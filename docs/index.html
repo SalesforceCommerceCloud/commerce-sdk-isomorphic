@@ -117,7 +117,7 @@
 				<a href="#migration-off-node-fetch" id="migration-off-node-fetch" style="color: inherit; text-decoration: none;">
 					<h3>Migration off node-fetch</h3>
 				</a>
-				<p><code>node-fetch@2</code> is maintenance-only, and the upstream Node.js fix for the keep-alive regression (see <a href="#nodejs-version-compatibility">Node.js version compatibility</a>) works around but does not remove the underlying <code>node-fetch</code> heuristic. A future release will replace <code>node-fetch</code> on the server path with the Node.js built-in <code>fetch</code> (available in Node 18 and later, which the SDK&#39;s current <code>^20.x</code>/<code>^22.x</code> requirement already satisfies). This will change how custom <code>agent</code> options work (built-in <code>fetch</code> is backed by undici and does not accept an <code>http.Agent</code>/<code>https.Agent</code>), and continue to honor a caller-supplied fetch via the <a href="#custom-fetch-function"><code>fetch</code> client-config option</a>.</p>
+				<p><code>node-fetch@2</code> is maintenance-only, and the upstream Node.js fix for the keep-alive regression (see <a href="#nodejs-version-compatibility">Node.js version compatibility</a>) works around but does not remove the underlying <code>node-fetch</code> heuristic. A future release will replace <code>node-fetch</code> on the server path with the Node.js built-in <code>fetch</code> (available in Node 18 and later, which every supported Node version satisfies). This will change how custom <code>agent</code> options work (built-in <code>fetch</code> is backed by undici and does not accept an <code>http.Agent</code>/<code>https.Agent</code>), and continue to honor a caller-supplied fetch via the <a href="#custom-fetch-function"><code>fetch</code> client-config option</a>.</p>
 				<a href="#getting-started" id="getting-started" style="color: inherit; text-decoration: none;">
 					<h2>Getting Started</h2>
 				</a>
@@ -125,7 +125,7 @@
 					<h3>Requirements</h3>
 				</a>
 				<ul>
-					<li>Node <code>^20.x</code> or <code>^22.x</code></li>
+					<li>Node <code>^20.x</code>, <code>^22.x</code>, <code>^24.x</code> or <code>^26.x</code></li>
 					<li>The SDK requires B2C Commerce API (SCAPI) to be configured. For more info see <a href="https://developer.salesforce.com/docs/commerce/commerce-api/guide/get-started.html">Getting started with SCAPI</a>.</li>
 				</ul>
 				<a href="#nodejs-version-compatibility" id="nodejs-version-compatibility" style="color: inherit; text-decoration: none;">
@@ -421,6 +421,10 @@ yarn install commerce-sdk-isomorphic</code></pre>
 
 <span class="hljs-built_in">console</span>.log(<span class="hljs-string">&quot;categoriesResult: &quot;</span>, categoriesResult);</code></pre>
 				<p><strong>NOTE: In the next major version release, path parameters will be single encoded by default</strong></p>
+				<a href="#contributing" id="contributing" style="color: inherit; text-decoration: none;">
+					<h2>Contributing</h2>
+				</a>
+				<p>The SDK is generated from the SCAPI OAS specs that the ECOM monorepo publishes. To update them, see <a href="./Contributing.md#updating-apis">Updating APIs</a> and the <a href="./docs/ecom-spec-contract.md">ECOM spec source contract</a>.</p>
 				<a href="#license-information" id="license-information" style="color: inherit; text-decoration: none;">
 					<h2>License Information</h2>
 				</a>

@@ -203,7 +203,8 @@
 						<li><strong>Allowable value:</strong> <code>promotions</code> value in the <code>expand</code> query parameter</li>
 						<li><strong>Query parameters:</strong> <code>perPricebook</code>, <code>allImages</code>, and <code>allVariationProperties</code></li>
 						<li><strong>Responses:</strong> <code>productPromotions</code>, <code>imageGroups</code>, <code>priceRanges</code>, <code>tieredPrices</code>, <code>variants</code>, and <code>variationGroups</code></li>
-						<li>Pass in only the <code>expand</code> values and query parameters that you consider necessary to meet your PLP requirements. Requesting large amounts of information can increase the latency, especially if there&#39;s a lot of data to be returned (for example, many imageGroups and variants).*<br /></li>
+						<li>Pass in only the <code>expand</code> values and query parameters that you consider necessary to meet your PLP requirements. Requesting large amounts of information can increase the latency, especially if there&#39;s a lot of data to be returned (for example, many imageGroups and variants).<br />
+						</li>
 					</ul>
 					<p>Simple example:</p>
 					<pre><code class="language-typescript">  <span class="hljs-keyword">import</span> { ShopperSearch } <span class="hljs-keyword">from</span> <span class="hljs-string">&quot;commerce-sdk-isomorphic&quot;</span>;
@@ -285,7 +286,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperSearch/apis/DefaultApi.ts:304</li>
+									<li>Defined in src/lib/shopperSearch/apis/DefaultApi.ts:305</li>
 								</ul>
 							</aside>
 							<h4 class="tsd-parameters-title">Parameters</h4>
@@ -307,7 +308,7 @@
 					<div class="tsd-signature tsd-kind-icon">client<wbr>Config<span class="tsd-signature-symbol">:</span> <a href="clientconfig.clientconfig-1.html" class="tsd-signature-type">ClientConfig</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">ConfigParameters</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol"> &amp; </span><span class="tsd-signature-symbol">{ </span>baseUri<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> }</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperSearch/apis/DefaultApi.ts:297</li>
+							<li>Defined in src/lib/shopperSearch/apis/DefaultApi.ts:298</li>
 						</ul>
 					</aside>
 				</section>
@@ -317,7 +318,7 @@
 					<div class="tsd-signature tsd-kind-icon">default<wbr>Base<wbr>Uri<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">"https://{shortCode}.api.commercecloud.salesforce.com/search/shopper-search/v1"</span><span class="tsd-signature-symbol"> = currentBaseUri</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperSearch/apis/DefaultApi.ts:299</li>
+							<li>Defined in src/lib/shopperSearch/apis/DefaultApi.ts:300</li>
 						</ul>
 					</aside>
 				</section>
@@ -327,7 +328,7 @@
 					<div class="tsd-signature tsd-kind-icon">param<wbr>Keys<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{ </span>getSearchSuggestions<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"q"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"searchMode"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"limit"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"currency"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"expand"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"includedCustomProductProperties"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"includeEinsteinSuggestedPhrases"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getSearchSuggestionsRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"q"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>productSearch<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"select"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"q"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"refine"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"sort"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"searchMode"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"currency"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"expand"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"allImages"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"imgTypes"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"perPricebook"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"allVariationProperties"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"includedCustomVariationProperties"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"limit"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"offset"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>productSearchRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol"> }</span><span class="tsd-signature-symbol"> = {getSearchSuggestions: [&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;q&#x27;,&#x27;searchMode&#x27;,&#x27;limit&#x27;,&#x27;currency&#x27;,&#x27;locale&#x27;,&#x27;expand&#x27;,&#x27;includedCustomProductProperties&#x27;,&#x27;includeEinsteinSuggestedPhrases&#x27;,&#x27;personalized&#x27;,],getSearchSuggestionsRequired: [&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;q&#x27;,],productSearch: [&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;select&#x27;,&#x27;q&#x27;,&#x27;refine&#x27;,&#x27;sort&#x27;,&#x27;searchMode&#x27;,&#x27;currency&#x27;,&#x27;locale&#x27;,&#x27;expand&#x27;,&#x27;allImages&#x27;,&#x27;imgTypes&#x27;,&#x27;perPricebook&#x27;,&#x27;allVariationProperties&#x27;,&#x27;includedCustomVariationProperties&#x27;,&#x27;limit&#x27;,&#x27;offset&#x27;,&#x27;personalized&#x27;,],productSearchRequired: [&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],} as const</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperSearch/apis/DefaultApi.ts:313</li>
+							<li>Defined in src/lib/shopperSearch/apis/DefaultApi.ts:314</li>
 						</ul>
 					</aside>
 					<div class="tsd-type-declaration">
@@ -362,7 +363,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperSearch/apis/DefaultApi.ts:385</li>
+									<li>Defined in src/lib/shopperSearch/apis/DefaultApi.ts:390</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -389,7 +390,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperSearch/apis/DefaultApi.ts:429</li>
+									<li>Defined in src/lib/shopperSearch/apis/DefaultApi.ts:438</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -439,7 +440,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperSearch/apis/DefaultApi.ts:673</li>
+									<li>Defined in src/lib/shopperSearch/apis/DefaultApi.ts:690</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -467,7 +468,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperSearch/apis/DefaultApi.ts:760</li>
+									<li>Defined in src/lib/shopperSearch/apis/DefaultApi.ts:781</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -516,7 +517,7 @@
 					<div class="tsd-signature tsd-kind-icon">api<wbr>Paths<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">object</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperSearch/apis/DefaultApi.ts:301</li>
+							<li>Defined in src/lib/shopperSearch/apis/DefaultApi.ts:302</li>
 						</ul>
 					</aside>
 					<section class="tsd-panel tsd-member tsd-kind-variable tsd-parent-kind-object-literal">
@@ -525,7 +526,7 @@
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Search<wbr>Suggestions<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/search-suggestions&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperSearch/apis/DefaultApi.ts:302</li>
+								<li>Defined in src/lib/shopperSearch/apis/DefaultApi.ts:303</li>
 							</ul>
 						</aside>
 					</section>
@@ -535,7 +536,7 @@
 						<div class="tsd-signature tsd-kind-icon">product<wbr>Search<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/product-search&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperSearch/apis/DefaultApi.ts:303</li>
+								<li>Defined in src/lib/shopperSearch/apis/DefaultApi.ts:304</li>
 							</ul>
 						</aside>
 					</section>

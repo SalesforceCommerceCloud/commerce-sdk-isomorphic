@@ -134,7 +134,8 @@
 -H <span class="hljs-string">&quot;Authorization: Bearer {access_token}&quot;</span> \
 -H <span class="hljs-string">&quot;Content-Type: application/json&quot;</span> \
 -d <span class="hljs-string">&#x27;{ &quot;customQualifiers&quot;: { &quot;deviceType&quot;: &quot;mobile&quot; }, &quot;assignmentQualifiers&quot;: { &quot;storeId&quot;: &quot;boston&quot; } }&#x27;</span></code></pre>
-					<p>For detailed usage information, see the <a href="https://developer.salesforce.com/docs/commerce/commerce-api/guide/shopper-context-api.html">Shopper Context guides</a>.*<br /></p>
+					<p>For detailed usage information, see the <a href="https://developer.salesforce.com/docs/commerce/commerce-api/guide/shopper-context-api.html">Shopper Context guides</a>.
+					<br /></p>
 					<p>Simple example:</p>
 					<pre><code class="language-typescript">  <span class="hljs-keyword">import</span> { ShopperContext } <span class="hljs-keyword">from</span> <span class="hljs-string">&quot;commerce-sdk-isomorphic&quot;</span>;
 
@@ -217,7 +218,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:200</li>
+									<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:201</li>
 								</ul>
 							</aside>
 							<h4 class="tsd-parameters-title">Parameters</h4>
@@ -239,7 +240,7 @@
 					<div class="tsd-signature tsd-kind-icon">client<wbr>Config<span class="tsd-signature-symbol">:</span> <a href="clientconfig.clientconfig-1.html" class="tsd-signature-type">ClientConfig</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">ConfigParameters</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol"> &amp; </span><span class="tsd-signature-symbol">{ </span>baseUri<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> }</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:191</li>
+							<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:192</li>
 						</ul>
 					</aside>
 				</section>
@@ -249,7 +250,7 @@
 					<div class="tsd-signature tsd-kind-icon">default<wbr>Base<wbr>Uri<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">"https://{shortCode}.api.commercecloud.salesforce.com/shopper/shopper-context/v1"</span><span class="tsd-signature-symbol"> = currentBaseUri</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:193</li>
+							<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:194</li>
 						</ul>
 					</aside>
 				</section>
@@ -259,7 +260,7 @@
 					<div class="tsd-signature tsd-kind-icon">param<wbr>Keys<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{ </span>createShopperContext<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"usid"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"evaluateContextWithClientIp"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>createShopperContextRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"usid"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>deleteShopperContext<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"usid"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>deleteShopperContextRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"usid"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getShopperContext<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"usid"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getShopperContextRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"usid"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateShopperContext<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"usid"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"evaluateContextWithClientIp"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateShopperContextRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"usid"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol"> }</span><span class="tsd-signature-symbol"> = {createShopperContext: [&#x27;usid&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;evaluateContextWithClientIp&#x27;,],createShopperContextRequired: [&#x27;usid&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],deleteShopperContext: [&#x27;usid&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],deleteShopperContextRequired: [&#x27;usid&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],getShopperContext: [&#x27;usid&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],getShopperContextRequired: [&#x27;usid&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],updateShopperContext: [&#x27;usid&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;evaluateContextWithClientIp&#x27;,],updateShopperContextRequired: [&#x27;usid&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],} as const</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:209</li>
+							<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:210</li>
 						</ul>
 					</aside>
 					<div class="tsd-type-declaration">
@@ -306,7 +307,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:277</li>
+									<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:278</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -331,7 +332,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:311</li>
+									<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:312</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -377,7 +378,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:460</li>
+									<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:461</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -403,7 +404,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:484</li>
+									<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:485</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -452,7 +453,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:614</li>
+									<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:615</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -477,7 +478,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:638</li>
+									<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:639</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -523,7 +524,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:804</li>
+									<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:805</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -574,7 +575,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:868</li>
+									<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:869</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -646,7 +647,7 @@
 					<div class="tsd-signature tsd-kind-icon">api<wbr>Paths<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">object</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:195</li>
+							<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:196</li>
 						</ul>
 					</aside>
 					<section class="tsd-panel tsd-member tsd-kind-variable tsd-parent-kind-object-literal">
@@ -655,7 +656,7 @@
 						<div class="tsd-signature tsd-kind-icon">create<wbr>Shopper<wbr>Context<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/shopper-context/{usid}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:196</li>
+								<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:197</li>
 							</ul>
 						</aside>
 					</section>
@@ -665,7 +666,7 @@
 						<div class="tsd-signature tsd-kind-icon">delete<wbr>Shopper<wbr>Context<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/shopper-context/{usid}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:197</li>
+								<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:198</li>
 							</ul>
 						</aside>
 					</section>
@@ -675,7 +676,7 @@
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Shopper<wbr>Context<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/shopper-context/{usid}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:198</li>
+								<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:199</li>
 							</ul>
 						</aside>
 					</section>
@@ -685,7 +686,7 @@
 						<div class="tsd-signature tsd-kind-icon">update<wbr>Shopper<wbr>Context<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/shopper-context/{usid}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:199</li>
+								<li>Defined in src/lib/shopperContext/apis/DefaultApi.ts:200</li>
 							</ul>
 						</aside>
 					</section>

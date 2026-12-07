@@ -126,6 +126,16 @@
 					<p>Retrieve a registered customer profile. Requires a registered shopper SLAS token.</p>
 					<pre><code class="language-sh">curl <span class="hljs-string">&quot;https://{shortCode}.api.commercecloud.salesforce.com/customer/shopper-customers/v1/organizations/{organizationId}/customers/{customerId}?siteId=RefArch&quot;</span> \
 -H <span class="hljs-string">&quot;Authorization: Bearer {access_token}&quot;</span></code></pre>
+					<a href="#manage-a-customer39s-preferred-store" id="manage-a-customer39s-preferred-store" style="color: inherit; text-decoration: none;">
+						<h3>Manage a Customer&#39;s Preferred Store</h3>
+					</a>
+					<p>Use <code>PATCH /customers/{customerId}</code> with the string attribute <code>preferredStoreId</code> to set the customer&#39;s preferred store for the site specified by <code>siteId</code>. A nonempty ID must not exceed 256 characters. Store existence and site association are not validated; IDs are stored and returned unchanged. Omit <code>preferredStoreId</code> to leave the preference unchanged.</p>
+					<pre><code class="language-json">{
+<span class="hljs-attr">&quot;preferredStoreId&quot;</span>: <span class="hljs-string">&quot;store-001&quot;</span>
+}</code></pre>
+					<p>To clear the preference, send <code>{&quot;preferredStoreId&quot;: null}</code> or <code>{&quot;preferredStoreId&quot;: &quot;&quot;}</code>. Updates and clears affect only the requested site and preserve other sites&#39; preferences.</p>
+					<p><code>GET /customers/{customerId}</code> returns only the stored preferred store ID for the requested site. There is no Default fallback. When no preference is set for that site, <code>preferredStoreId</code> is omitted from the response.</p>
+					<p>The returned ID can be invalid if the store was deleted or updated after the customer selected it as their preferred store. Applications must handle a saved ID that no longer identifies an available store.</p>
 					<a href="#register-a-new-customer" id="register-a-new-customer" style="color: inherit; text-decoration: none;">
 						<h3>Register a New Customer</h3>
 					</a>
@@ -162,7 +172,8 @@
 						<h2>Related APIs</h2>
 					</a>
 					<ul>
-						<li><a href="https://developer.salesforce.com/docs/commerce/commerce-api/references/customers?meta=Summary">Customers (Admin)</a> — Manage customer records, addresses, and credentials.*<br /></li>
+						<li><a href="https://developer.salesforce.com/docs/commerce/commerce-api/references/customers?meta=Summary">Customers (Admin)</a> — Manage customer records, addresses, and credentials.<br />
+						</li>
 					</ul>
 					<p>Simple example:</p>
 					<pre><code class="language-typescript">  <span class="hljs-keyword">import</span> { ShopperCustomers } <span class="hljs-keyword">from</span> <span class="hljs-string">&quot;commerce-sdk-isomorphic&quot;</span>;
@@ -276,7 +287,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:729</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:746</li>
 								</ul>
 							</aside>
 							<h4 class="tsd-parameters-title">Parameters</h4>
@@ -298,7 +309,7 @@
 					<div class="tsd-signature tsd-kind-icon">client<wbr>Config<span class="tsd-signature-symbol">:</span> <a href="clientconfig.clientconfig-1.html" class="tsd-signature-type">ClientConfig</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">ConfigParameters</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol"> &amp; </span><span class="tsd-signature-symbol">{ </span>baseUri<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> }</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:690</li>
+							<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:707</li>
 						</ul>
 					</aside>
 				</section>
@@ -308,7 +319,7 @@
 					<div class="tsd-signature tsd-kind-icon">default<wbr>Base<wbr>Uri<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">"https://{shortCode}.api.commercecloud.salesforce.com/customer/shopper-customers/v1"</span><span class="tsd-signature-symbol"> = currentBaseUri</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:692</li>
+							<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:709</li>
 						</ul>
 					</aside>
 				</section>
@@ -318,7 +329,7 @@
 					<div class="tsd-signature tsd-kind-icon">param<wbr>Keys<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{ </span>completeCustomerPaymentMethodReferenceSetup<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"zoneId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>completeCustomerPaymentMethodReferenceSetupRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"zoneId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>createCustomerAddress<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>createCustomerAddressRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>createCustomerPaymentInstrument<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>createCustomerPaymentInstrumentRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>createCustomerProductList<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>createCustomerProductListItem<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"listId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>createCustomerProductListItemRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"listId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>createCustomerProductListRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>deleteCustomerPaymentInstrument<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"paymentInstrumentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>deleteCustomerPaymentInstrumentRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"paymentInstrumentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>deleteCustomerPaymentMethodReference<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"paymentMethodReferenceId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"accountId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>deleteCustomerPaymentMethodReferenceRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"paymentMethodReferenceId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"accountId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>deleteCustomerProductList<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"listId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>deleteCustomerProductListItem<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"itemId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"listId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>deleteCustomerProductListItemRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"itemId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"listId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>deleteCustomerProductListRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"listId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getCustomer<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"expand"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getCustomerAddress<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"addressName"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getCustomerAddressRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"addressName"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getCustomerBaskets<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getCustomerBasketsRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getCustomerOrders<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"crossSites"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"from"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"until"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"status"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"expand"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"limit"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"offset"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getCustomerOrdersRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getCustomerPaymentInstrument<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"paymentInstrumentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getCustomerPaymentInstrumentRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"paymentInstrumentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getCustomerProductList<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"listId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getCustomerProductListItem<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"itemId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"listId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getCustomerProductListItemRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"itemId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"listId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getCustomerProductListRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"listId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getCustomerProductLists<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getCustomerProductListsRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getCustomerRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getExternalProfile<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"externalId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"authenticationProviderId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getExternalProfileRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"externalId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"authenticationProviderId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getProductListItem<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"itemId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"listId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getProductListItemRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"itemId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"listId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getPublicProductList<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"listId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getPublicProductListItems<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"listId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"expand"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getPublicProductListItemsRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"listId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getPublicProductListRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"listId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getPublicProductListsBySearchTerm<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"email"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"firstName"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"lastName"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getPublicProductListsBySearchTermRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getResetPasswordToken<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getResetPasswordTokenRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>registerCustomer<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>registerCustomerRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>registerExternalProfile<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>registerExternalProfileRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>removeCustomerAddress<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"addressName"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>removeCustomerAddressRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"addressName"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>resetPassword<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>resetPasswordRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>setupCustomerPaymentMethodReference<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"zoneId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>setupCustomerPaymentMethodReferenceRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"zoneId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateCustomer<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateCustomerAddress<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"addressName"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateCustomerAddressRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"addressName"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateCustomerPassword<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateCustomerPasswordRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateCustomerPaymentInstrument<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"paymentInstrumentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateCustomerPaymentInstrumentRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"paymentInstrumentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateCustomerProductList<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"listId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateCustomerProductListItem<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"itemId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"listId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateCustomerProductListItemRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"itemId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"listId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateCustomerProductListRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"listId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateCustomerRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"customerId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol"> }</span><span class="tsd-signature-symbol"> = {completeCustomerPaymentMethodReferenceSetup: [&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;zoneId&#x27;,],completeCustomerPaymentMethodReferenceSetupRequired: [&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;zoneId&#x27;,],createCustomerAddress: [&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],createCustomerAddressRequired: [&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],createCustomerPaymentInstrument: [&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],createCustomerPaymentInstrumentRequired: [&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],createCustomerProductList: [&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],createCustomerProductListRequired: [&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],createCustomerProductListItem: [&#x27;listId&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],createCustomerProductListItemRequired: [&#x27;listId&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],deleteCustomerPaymentInstrument: [&#x27;paymentInstrumentId&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],deleteCustomerPaymentInstrumentRequired: [&#x27;paymentInstrumentId&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],deleteCustomerPaymentMethodReference: [&#x27;paymentMethodReferenceId&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;accountId&#x27;,],deleteCustomerPaymentMethodReferenceRequired: [&#x27;paymentMethodReferenceId&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;accountId&#x27;,],deleteCustomerProductList: [&#x27;listId&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],deleteCustomerProductListRequired: [&#x27;listId&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],deleteCustomerProductListItem: [&#x27;itemId&#x27;,&#x27;listId&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],deleteCustomerProductListItemRequired: [&#x27;itemId&#x27;,&#x27;listId&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],getCustomer: [&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;expand&#x27;,&#x27;personalized&#x27;,],getCustomerRequired: [&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],getCustomerAddress: [&#x27;addressName&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;personalized&#x27;,],getCustomerAddressRequired: [&#x27;addressName&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],getCustomerBaskets: [&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;personalized&#x27;,],getCustomerBasketsRequired: [&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],getCustomerOrders: [&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;crossSites&#x27;,&#x27;from&#x27;,&#x27;until&#x27;,&#x27;status&#x27;,&#x27;expand&#x27;,&#x27;limit&#x27;,&#x27;offset&#x27;,&#x27;personalized&#x27;,],getCustomerOrdersRequired: [&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],getCustomerPaymentInstrument: [&#x27;paymentInstrumentId&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;personalized&#x27;,],getCustomerPaymentInstrumentRequired: [&#x27;paymentInstrumentId&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],getCustomerProductList: [&#x27;listId&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;personalized&#x27;,],getCustomerProductListRequired: [&#x27;listId&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],getCustomerProductListItem: [&#x27;itemId&#x27;,&#x27;listId&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;personalized&#x27;,],getCustomerProductListItemRequired: [&#x27;itemId&#x27;,&#x27;listId&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],getCustomerProductLists: [&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;personalized&#x27;,],getCustomerProductListsRequired: [&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],getExternalProfile: [&#x27;organizationId&#x27;,&#x27;externalId&#x27;,&#x27;authenticationProviderId&#x27;,&#x27;siteId&#x27;,&#x27;personalized&#x27;,],getExternalProfileRequired: [&#x27;organizationId&#x27;,&#x27;externalId&#x27;,&#x27;authenticationProviderId&#x27;,&#x27;siteId&#x27;,],getProductListItem: [&#x27;itemId&#x27;,&#x27;listId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;personalized&#x27;,],getProductListItemRequired: [&#x27;itemId&#x27;,&#x27;listId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],getPublicProductList: [&#x27;listId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;personalized&#x27;,],getPublicProductListRequired: [&#x27;listId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],getPublicProductListItems: [&#x27;listId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;expand&#x27;,&#x27;personalized&#x27;,],getPublicProductListItemsRequired: [&#x27;listId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],getPublicProductListsBySearchTerm: [&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;email&#x27;,&#x27;firstName&#x27;,&#x27;lastName&#x27;,&#x27;personalized&#x27;,],getPublicProductListsBySearchTermRequired: [&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],getResetPasswordToken: [&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],getResetPasswordTokenRequired: [&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],registerCustomer: [&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],registerCustomerRequired: [&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],registerExternalProfile: [&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],registerExternalProfileRequired: [&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],removeCustomerAddress: [&#x27;addressName&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],removeCustomerAddressRequired: [&#x27;addressName&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],resetPassword: [&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],resetPasswordRequired: [&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],setupCustomerPaymentMethodReference: [&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;zoneId&#x27;,],setupCustomerPaymentMethodReferenceRequired: [&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;zoneId&#x27;,],updateCustomer: [&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],updateCustomerRequired: [&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],updateCustomerAddress: [&#x27;addressName&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],updateCustomerAddressRequired: [&#x27;addressName&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],updateCustomerPassword: [&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],updateCustomerPasswordRequired: [&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],updateCustomerPaymentInstrument: [&#x27;paymentInstrumentId&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],updateCustomerPaymentInstrumentRequired: [&#x27;paymentInstrumentId&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],updateCustomerProductList: [&#x27;listId&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],updateCustomerProductListRequired: [&#x27;listId&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],updateCustomerProductListItem: [&#x27;itemId&#x27;,&#x27;listId&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],updateCustomerProductListItemRequired: [&#x27;itemId&#x27;,&#x27;listId&#x27;,&#x27;customerId&#x27;,&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],} as const</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:738</li>
+							<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:755</li>
 						</ul>
 					</aside>
 					<div class="tsd-type-declaration">
@@ -545,7 +556,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:1157</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:1174</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -571,7 +582,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:1185</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:1202</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -620,7 +631,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:1332</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:1349</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -645,7 +656,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:1358</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:1375</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -691,7 +702,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:1492</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:1509</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -716,7 +727,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:1518</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:1535</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -762,7 +773,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:1652</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:1669</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -787,7 +798,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:1678</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:1695</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -833,7 +844,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:1824</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:1841</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -869,7 +880,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:1863</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:1880</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -928,7 +939,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2019</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2036</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -953,7 +964,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2045</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2062</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -999,7 +1010,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2188</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2205</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1025,7 +1036,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2216</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2233</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1074,7 +1085,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2369</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2386</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1100,7 +1111,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2395</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2412</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1149,7 +1160,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2538</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2555</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1174,7 +1185,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2566</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2583</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1220,7 +1231,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2728</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2745</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1245,7 +1256,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2764</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2781</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1291,7 +1302,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2922</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2939</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1316,7 +1327,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2954</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:2971</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1362,7 +1373,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:3110</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:3127</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1387,7 +1398,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:3140</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:3157</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1433,7 +1444,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:3294</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:3311</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1458,7 +1469,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:3340</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:3357</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1504,7 +1515,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:3544</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:3561</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1529,7 +1540,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:3576</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:3593</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1575,7 +1586,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:3733</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:3750</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1600,7 +1611,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:3765</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:3782</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1646,7 +1657,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:3923</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:3940</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1671,7 +1682,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:3957</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:3974</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1717,7 +1728,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:4124</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:4141</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1742,7 +1753,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:4154</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:4171</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1788,7 +1799,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:4300</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:4317</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1813,7 +1824,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:4332</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:4349</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1859,7 +1870,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:4489</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:4506</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1884,7 +1895,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:4521</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:4538</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1930,7 +1941,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:4677</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:4694</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1955,7 +1966,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:4707</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:4724</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2001,7 +2012,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:4853</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:4870</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2027,7 +2038,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:4885</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:4902</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2076,7 +2087,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5040</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5057</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2101,7 +2112,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5074</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5091</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2147,7 +2158,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5227</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5244</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2173,7 +2184,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5251</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5268</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2222,7 +2233,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5373</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5390</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2248,7 +2259,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5397</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5414</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2297,7 +2308,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5519</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5536</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2322,7 +2333,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5543</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5560</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2368,7 +2379,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5666</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5683</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2393,7 +2404,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5692</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5709</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2439,7 +2450,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5833</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5850</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2465,7 +2476,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5857</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5874</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2514,7 +2525,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:5983</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6000</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2540,7 +2551,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6011</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6028</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2589,7 +2600,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6156</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6173</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2614,7 +2625,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6182</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6199</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2660,7 +2671,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6317</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6334</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2685,7 +2696,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6345</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6362</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2731,7 +2742,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6490</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6507</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2756,7 +2767,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6516</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6533</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2802,7 +2813,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6653</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6670</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2827,7 +2838,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6681</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6698</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2873,7 +2884,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6827</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6844</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2898,7 +2909,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6855</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:6872</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2944,7 +2955,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:7011</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:7028</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2978,7 +2989,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:7050</li>
+									<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:7067</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3033,7 +3044,7 @@
 					<div class="tsd-signature tsd-kind-icon">api<wbr>Paths<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">object</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:694</li>
+							<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:711</li>
 						</ul>
 					</aside>
 					<section class="tsd-panel tsd-member tsd-kind-variable tsd-parent-kind-object-literal">
@@ -3042,7 +3053,7 @@
 						<div class="tsd-signature tsd-kind-icon">complete<wbr>Customer<wbr>Payment<wbr>Method<wbr>Reference<wbr>Setup<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/payment-method-references/actions/complete&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:695</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:712</li>
 							</ul>
 						</aside>
 					</section>
@@ -3052,7 +3063,7 @@
 						<div class="tsd-signature tsd-kind-icon">create<wbr>Customer<wbr>Address<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/addresses&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:696</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:713</li>
 							</ul>
 						</aside>
 					</section>
@@ -3062,7 +3073,7 @@
 						<div class="tsd-signature tsd-kind-icon">create<wbr>Customer<wbr>Payment<wbr>Instrument<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/payment-instruments&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:697</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:714</li>
 							</ul>
 						</aside>
 					</section>
@@ -3072,7 +3083,7 @@
 						<div class="tsd-signature tsd-kind-icon">create<wbr>Customer<wbr>Product<wbr>List<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/product-lists&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:698</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:715</li>
 							</ul>
 						</aside>
 					</section>
@@ -3082,7 +3093,7 @@
 						<div class="tsd-signature tsd-kind-icon">create<wbr>Customer<wbr>Product<wbr>List<wbr>Item<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/product-lists/{listId}/items&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:699</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:716</li>
 							</ul>
 						</aside>
 					</section>
@@ -3092,7 +3103,7 @@
 						<div class="tsd-signature tsd-kind-icon">delete<wbr>Customer<wbr>Payment<wbr>Instrument<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/payment-instruments/{paymentInstrumentId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:700</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:717</li>
 							</ul>
 						</aside>
 					</section>
@@ -3102,7 +3113,7 @@
 						<div class="tsd-signature tsd-kind-icon">delete<wbr>Customer<wbr>Payment<wbr>Method<wbr>Reference<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/payment-method-references/{paymentMethodReferenceId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:701</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:718</li>
 							</ul>
 						</aside>
 					</section>
@@ -3112,7 +3123,7 @@
 						<div class="tsd-signature tsd-kind-icon">delete<wbr>Customer<wbr>Product<wbr>List<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/product-lists/{listId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:702</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:719</li>
 							</ul>
 						</aside>
 					</section>
@@ -3122,7 +3133,7 @@
 						<div class="tsd-signature tsd-kind-icon">delete<wbr>Customer<wbr>Product<wbr>List<wbr>Item<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/product-lists/{listId}/items/{itemId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:703</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:720</li>
 							</ul>
 						</aside>
 					</section>
@@ -3132,7 +3143,7 @@
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Customer<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:704</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:721</li>
 							</ul>
 						</aside>
 					</section>
@@ -3142,7 +3153,7 @@
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Customer<wbr>Address<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/addresses/{addressName}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:705</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:722</li>
 							</ul>
 						</aside>
 					</section>
@@ -3152,7 +3163,7 @@
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Customer<wbr>Baskets<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/baskets&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:706</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:723</li>
 							</ul>
 						</aside>
 					</section>
@@ -3162,7 +3173,7 @@
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Customer<wbr>Orders<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/orders&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:707</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:724</li>
 							</ul>
 						</aside>
 					</section>
@@ -3172,7 +3183,7 @@
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Customer<wbr>Payment<wbr>Instrument<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/payment-instruments/{paymentInstrumentId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:708</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:725</li>
 							</ul>
 						</aside>
 					</section>
@@ -3182,7 +3193,7 @@
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Customer<wbr>Product<wbr>List<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/product-lists/{listId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:709</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:726</li>
 							</ul>
 						</aside>
 					</section>
@@ -3192,7 +3203,7 @@
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Customer<wbr>Product<wbr>List<wbr>Item<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/product-lists/{listId}/items/{itemId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:710</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:727</li>
 							</ul>
 						</aside>
 					</section>
@@ -3202,7 +3213,7 @@
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Customer<wbr>Product<wbr>Lists<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/product-lists&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:711</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:728</li>
 							</ul>
 						</aside>
 					</section>
@@ -3212,7 +3223,7 @@
 						<div class="tsd-signature tsd-kind-icon">get<wbr>External<wbr>Profile<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/external-profile&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:712</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:729</li>
 							</ul>
 						</aside>
 					</section>
@@ -3222,7 +3233,7 @@
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Product<wbr>List<wbr>Item<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/product-lists/{listId}/items/{itemId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:713</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:730</li>
 							</ul>
 						</aside>
 					</section>
@@ -3232,7 +3243,7 @@
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Public<wbr>Product<wbr>List<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/product-lists/{listId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:714</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:731</li>
 							</ul>
 						</aside>
 					</section>
@@ -3242,7 +3253,7 @@
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Public<wbr>Product<wbr>List<wbr>Items<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/product-lists/{listId}/items&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:715</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:732</li>
 							</ul>
 						</aside>
 					</section>
@@ -3252,7 +3263,7 @@
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Public<wbr>Product<wbr>Lists<wbr>BySearch<wbr>Term<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/product-lists&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:716</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:733</li>
 							</ul>
 						</aside>
 					</section>
@@ -3262,7 +3273,7 @@
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Reset<wbr>Password<wbr>Token<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/password/actions/create-reset-token&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:717</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:734</li>
 							</ul>
 						</aside>
 					</section>
@@ -3272,7 +3283,7 @@
 						<div class="tsd-signature tsd-kind-icon">register<wbr>Customer<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:718</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:735</li>
 							</ul>
 						</aside>
 					</section>
@@ -3282,7 +3293,7 @@
 						<div class="tsd-signature tsd-kind-icon">register<wbr>External<wbr>Profile<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/external-profile&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:719</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:736</li>
 							</ul>
 						</aside>
 					</section>
@@ -3292,7 +3303,7 @@
 						<div class="tsd-signature tsd-kind-icon">remove<wbr>Customer<wbr>Address<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/addresses/{addressName}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:720</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:737</li>
 							</ul>
 						</aside>
 					</section>
@@ -3302,7 +3313,7 @@
 						<div class="tsd-signature tsd-kind-icon">reset<wbr>Password<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/password/actions/reset&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:721</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:738</li>
 							</ul>
 						</aside>
 					</section>
@@ -3312,7 +3323,7 @@
 						<div class="tsd-signature tsd-kind-icon">setup<wbr>Customer<wbr>Payment<wbr>Method<wbr>Reference<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/payment-method-references/actions/setup&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:722</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:739</li>
 							</ul>
 						</aside>
 					</section>
@@ -3322,7 +3333,7 @@
 						<div class="tsd-signature tsd-kind-icon">update<wbr>Customer<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:723</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:740</li>
 							</ul>
 						</aside>
 					</section>
@@ -3332,7 +3343,7 @@
 						<div class="tsd-signature tsd-kind-icon">update<wbr>Customer<wbr>Address<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/addresses/{addressName}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:724</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:741</li>
 							</ul>
 						</aside>
 					</section>
@@ -3342,7 +3353,7 @@
 						<div class="tsd-signature tsd-kind-icon">update<wbr>Customer<wbr>Password<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/password&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:725</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:742</li>
 							</ul>
 						</aside>
 					</section>
@@ -3352,7 +3363,7 @@
 						<div class="tsd-signature tsd-kind-icon">update<wbr>Customer<wbr>Payment<wbr>Instrument<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/payment-instruments/{paymentInstrumentId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:726</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:743</li>
 							</ul>
 						</aside>
 					</section>
@@ -3362,7 +3373,7 @@
 						<div class="tsd-signature tsd-kind-icon">update<wbr>Customer<wbr>Product<wbr>List<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/product-lists/{listId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:727</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:744</li>
 							</ul>
 						</aside>
 					</section>
@@ -3372,7 +3383,7 @@
 						<div class="tsd-signature tsd-kind-icon">update<wbr>Customer<wbr>Product<wbr>List<wbr>Item<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/customers/{customerId}/product-lists/{listId}/items/{itemId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:728</li>
+								<li>Defined in src/lib/shopperCustomers/apis/DefaultApi.ts:745</li>
 							</ul>
 						</aside>
 					</section>

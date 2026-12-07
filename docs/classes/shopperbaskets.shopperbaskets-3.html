@@ -213,7 +213,8 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 					</a>
 					<ul>
 						<li><a href="https://developer.salesforce.com/docs/commerce/commerce-api/references/shopper-orders?meta=Summary">Shopper Orders</a> — Place an order from a completed basket.</li>
-						<li><a href="https://developer.salesforce.com/docs/commerce/commerce-api/references/shopper-payments?meta=Summary">Shopper Payments</a> — Retrieve payment method configuration for checkout.*<br /></li>
+						<li><a href="https://developer.salesforce.com/docs/commerce/commerce-api/references/shopper-payments?meta=Summary">Shopper Payments</a> — Retrieve payment method configuration for checkout.<br />
+						</li>
 					</ul>
 					<p>Simple example:</p>
 					<pre><code class="language-typescript">  <span class="hljs-keyword">import</span> { ShopperBaskets } <span class="hljs-keyword">from</span> <span class="hljs-string">&quot;commerce-sdk-isomorphic&quot;</span>;
@@ -330,7 +331,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:802</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:803</li>
 								</ul>
 							</aside>
 							<h4 class="tsd-parameters-title">Parameters</h4>
@@ -352,7 +353,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 					<div class="tsd-signature tsd-kind-icon">client<wbr>Config<span class="tsd-signature-symbol">:</span> <a href="clientconfig.clientconfig-1.html" class="tsd-signature-type">ClientConfig</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">ConfigParameters</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol"> &amp; </span><span class="tsd-signature-symbol">{ </span>baseUri<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> }</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:760</li>
+							<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:761</li>
 						</ul>
 					</aside>
 				</section>
@@ -362,7 +363,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 					<div class="tsd-signature tsd-kind-icon">default<wbr>Base<wbr>Uri<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">"https://{shortCode}.api.commercecloud.salesforce.com/checkout/shopper-baskets/v1"</span><span class="tsd-signature-symbol"> = currentBaseUri</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:762</li>
+							<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:763</li>
 						</ul>
 					</aside>
 				</section>
@@ -372,7 +373,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 					<div class="tsd-signature tsd-kind-icon">param<wbr>Keys<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{ </span>addCouponToBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>addCouponToBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>addGiftCertificateItemToBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>addGiftCertificateItemToBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>addItemToBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>addItemToBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>addPaymentInstrumentToBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>addPaymentInstrumentToBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>addPriceAdjustmentToBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>addPriceAdjustmentToBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>addPriceBooksToBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>addPriceBooksToBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>addTaxesForBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>addTaxesForBasketItem<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"itemId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>addTaxesForBasketItemRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"itemId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>addTaxesForBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>createBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"taxMode"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>createBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>createShipmentForBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>createShipmentForBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>deleteBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>deleteBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getPaymentMethodsForBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getPaymentMethodsForBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getPriceBooksForBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getPriceBooksForBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getShippingMethodsForShipment<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"shipmentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getShippingMethodsForShipmentRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"shipmentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getTaxesFromBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getTaxesFromBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>mergeBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"createDestinationBasket"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"productItemMergeMode"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>mergeBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>removeCouponFromBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"couponItemId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>removeCouponFromBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"couponItemId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>removeGiftCertificateItemFromBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"giftCertificateItemId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>removeGiftCertificateItemFromBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"giftCertificateItemId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>removeItemFromBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"itemId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>removeItemFromBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"itemId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>removePaymentInstrumentFromBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"paymentInstrumentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>removePaymentInstrumentFromBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"paymentInstrumentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>removePriceAdjustmentFromBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"priceAdjustmentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>removePriceAdjustmentFromBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"priceAdjustmentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>removeShipmentFromBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"shipmentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>removeShipmentFromBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"shipmentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>transferBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"overrideExisting"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"merge"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>transferBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateAsAgentBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateAsAgentBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateAsStorefrontBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"exchange"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateAsStorefrontBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"removeExternalTax"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateBillingAddressForBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"useAsShipping"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"removeExternalTax"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateBillingAddressForBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateCustomerForBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateCustomerForBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateGiftCertificateItemInBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"giftCertificateItemId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateGiftCertificateItemInBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"giftCertificateItemId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateItemInBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"itemId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"removeExternalTax"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateItemInBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"itemId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateItemsInBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"removeExternalTax"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateItemsInBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updatePaymentInstrumentInBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"paymentInstrumentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"removeExternalTax"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updatePaymentInstrumentInBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"paymentInstrumentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updatePriceAdjustmentInBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"priceAdjustmentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updatePriceAdjustmentInBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"priceAdjustmentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateShipmentForBasket<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"shipmentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateShipmentForBasketRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"shipmentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateShippingAddressForShipment<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"shipmentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"useAsBilling"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"removeExternalTax"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateShippingAddressForShipmentRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"shipmentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateShippingMethodForShipment<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"shipmentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateShippingMethodForShipmentRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"shipmentId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"basketId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol"> }</span><span class="tsd-signature-symbol"> = {addCouponToBasket: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;locale&#x27;,],addCouponToBasketRequired: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,],addGiftCertificateItemToBasket: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;locale&#x27;,],addGiftCertificateItemToBasketRequired: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,],addItemToBasket: [&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,&#x27;locale&#x27;,],addItemToBasketRequired: [&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],addPaymentInstrumentToBasket: [&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,&#x27;locale&#x27;,],addPaymentInstrumentToBasketRequired: [&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],addPriceAdjustmentToBasket: [&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,&#x27;locale&#x27;,],addPriceAdjustmentToBasketRequired: [&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],addPriceBooksToBasket: [&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],addPriceBooksToBasketRequired: [&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],addTaxesForBasket: [&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],addTaxesForBasketRequired: [&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],addTaxesForBasketItem: [&#x27;organizationId&#x27;,&#x27;itemId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],addTaxesForBasketItemRequired: [&#x27;organizationId&#x27;,&#x27;itemId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],createBasket: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;taxMode&#x27;,&#x27;locale&#x27;,],createBasketRequired: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,],createShipmentForBasket: [&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,&#x27;locale&#x27;,],createShipmentForBasketRequired: [&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],deleteBasket: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,],deleteBasketRequired: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,],getBasket: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;locale&#x27;,&#x27;personalized&#x27;,],getBasketRequired: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,],getPaymentMethodsForBasket: [&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,&#x27;locale&#x27;,&#x27;personalized&#x27;,],getPaymentMethodsForBasketRequired: [&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],getPriceBooksForBasket: [&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,&#x27;personalized&#x27;,],getPriceBooksForBasketRequired: [&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],getShippingMethodsForShipment: [&#x27;organizationId&#x27;,&#x27;shipmentId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,&#x27;locale&#x27;,&#x27;personalized&#x27;,],getShippingMethodsForShipmentRequired: [&#x27;organizationId&#x27;,&#x27;shipmentId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],getTaxesFromBasket: [&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,&#x27;personalized&#x27;,],getTaxesFromBasketRequired: [&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],mergeBasket: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;createDestinationBasket&#x27;,&#x27;productItemMergeMode&#x27;,&#x27;locale&#x27;,],mergeBasketRequired: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,],removeCouponFromBasket: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;couponItemId&#x27;,&#x27;locale&#x27;,],removeCouponFromBasketRequired: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;couponItemId&#x27;,],removeGiftCertificateItemFromBasket: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;giftCertificateItemId&#x27;,&#x27;locale&#x27;,],removeGiftCertificateItemFromBasketRequired: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;giftCertificateItemId&#x27;,],removeItemFromBasket: [&#x27;itemId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,&#x27;locale&#x27;,],removeItemFromBasketRequired: [&#x27;itemId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],removePaymentInstrumentFromBasket: [&#x27;paymentInstrumentId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,&#x27;locale&#x27;,],removePaymentInstrumentFromBasketRequired: [&#x27;paymentInstrumentId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],removePriceAdjustmentFromBasket: [&#x27;priceAdjustmentId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,&#x27;locale&#x27;,],removePriceAdjustmentFromBasketRequired: [&#x27;priceAdjustmentId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],removeShipmentFromBasket: [&#x27;shipmentId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,&#x27;locale&#x27;,],removeShipmentFromBasketRequired: [&#x27;shipmentId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],transferBasket: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;overrideExisting&#x27;,&#x27;merge&#x27;,&#x27;locale&#x27;,],transferBasketRequired: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,],updateAsAgentBasket: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;locale&#x27;,],updateAsAgentBasketRequired: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,],updateAsStorefrontBasket: [&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,&#x27;exchange&#x27;,&#x27;locale&#x27;,],updateAsStorefrontBasketRequired: [&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],updateBasket: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;removeExternalTax&#x27;,&#x27;locale&#x27;,],updateBasketRequired: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,],updateBillingAddressForBasket: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;locale&#x27;,&#x27;useAsShipping&#x27;,&#x27;removeExternalTax&#x27;,],updateBillingAddressForBasketRequired: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,],updateCustomerForBasket: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;locale&#x27;,],updateCustomerForBasketRequired: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,],updateGiftCertificateItemInBasket: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;giftCertificateItemId&#x27;,&#x27;locale&#x27;,],updateGiftCertificateItemInBasketRequired: [&#x27;siteId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;giftCertificateItemId&#x27;,],updateItemInBasket: [&#x27;itemId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,&#x27;removeExternalTax&#x27;,&#x27;locale&#x27;,],updateItemInBasketRequired: [&#x27;itemId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],updateItemsInBasket: [&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,&#x27;removeExternalTax&#x27;,&#x27;locale&#x27;,],updateItemsInBasketRequired: [&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],updatePaymentInstrumentInBasket: [&#x27;paymentInstrumentId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,&#x27;removeExternalTax&#x27;,&#x27;locale&#x27;,],updatePaymentInstrumentInBasketRequired: [&#x27;paymentInstrumentId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],updatePriceAdjustmentInBasket: [&#x27;priceAdjustmentId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],updatePriceAdjustmentInBasketRequired: [&#x27;priceAdjustmentId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],updateShipmentForBasket: [&#x27;shipmentId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,&#x27;locale&#x27;,],updateShipmentForBasketRequired: [&#x27;shipmentId&#x27;,&#x27;organizationId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],updateShippingAddressForShipment: [&#x27;organizationId&#x27;,&#x27;shipmentId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,&#x27;useAsBilling&#x27;,&#x27;removeExternalTax&#x27;,&#x27;locale&#x27;,],updateShippingAddressForShipmentRequired: [&#x27;organizationId&#x27;,&#x27;shipmentId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],updateShippingMethodForShipment: [&#x27;organizationId&#x27;,&#x27;shipmentId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,&#x27;locale&#x27;,],updateShippingMethodForShipmentRequired: [&#x27;organizationId&#x27;,&#x27;shipmentId&#x27;,&#x27;basketId&#x27;,&#x27;siteId&#x27;,],} as const</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:811</li>
+							<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:812</li>
 						</ul>
 					</aside>
 					<div class="tsd-type-declaration">
@@ -617,7 +618,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:1274</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:1275</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -643,7 +644,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:1302</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:1303</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -692,7 +693,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:1445</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:1446</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -718,7 +719,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:1473</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:1474</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -767,7 +768,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:1641</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:1642</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -819,7 +820,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:1694</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:1695</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -894,7 +895,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:1862</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:1863</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -920,7 +921,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:1890</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:1891</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -969,7 +970,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2033</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2034</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -995,7 +996,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2061</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2062</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1044,7 +1045,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2203</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2204</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1070,7 +1071,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2229</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2230</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1119,7 +1120,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2366</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2367</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1146,7 +1147,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2393</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2394</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1196,7 +1197,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2531</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2532</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1222,7 +1223,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2559</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2560</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1271,7 +1272,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2717</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2718</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1300,7 +1301,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2755</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2756</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1352,7 +1353,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2916</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2917</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1389,7 +1390,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2955</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:2956</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1449,7 +1450,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:3107</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:3108</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1475,7 +1476,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:3131</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:3132</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1524,7 +1525,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:3263</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:3268</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1550,7 +1551,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:3291</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:3300</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1599,7 +1600,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:3437</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:3454</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1625,7 +1626,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:3465</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:3486</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1674,7 +1675,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:3612</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:3641</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1702,7 +1703,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:3640</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:3673</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1753,7 +1754,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:3781</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:3822</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1779,7 +1780,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:3811</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:3856</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1828,7 +1829,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:3967</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:4020</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1854,7 +1855,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:3993</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:4050</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1903,7 +1904,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:4177</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:4238</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1998,7 +1999,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:4251</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:4312</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2116,7 +2117,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:4440</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:4501</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2142,7 +2143,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:4468</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:4529</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2191,7 +2192,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:4617</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:4678</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2217,7 +2218,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:4645</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:4706</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2266,7 +2267,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:4794</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:4855</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2292,7 +2293,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:4822</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:4883</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2341,7 +2342,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:4971</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:5032</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2367,7 +2368,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:4999</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:5060</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2416,7 +2417,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:5148</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:5209</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2442,7 +2443,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:5176</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:5237</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2491,7 +2492,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:5327</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:5388</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2519,7 +2520,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:5357</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:5418</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2570,7 +2571,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:5545</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:5606</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2608,7 +2609,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:5610</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:5671</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2669,7 +2670,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:5789</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:5850</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2695,7 +2696,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:5815</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:5876</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2744,7 +2745,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:5953</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:6014</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2770,7 +2771,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:5981</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:6042</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2819,7 +2820,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:6129</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:6190</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2846,7 +2847,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:6160</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:6221</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2896,7 +2897,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:6314</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:6375</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2922,7 +2923,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:6346</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:6407</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2971,7 +2972,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:6505</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:6566</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2997,7 +2998,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:6533</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:6594</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3046,7 +3047,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:6677</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:6738</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3072,7 +3073,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:6707</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:6768</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3121,7 +3122,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:6872</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:6933</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3158,7 +3159,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:6913</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:6974</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3218,7 +3219,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:7117</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:7178</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3277,7 +3278,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:7179</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:7240</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3359,7 +3360,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:7364</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:7425</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3385,7 +3386,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:7396</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:7457</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3434,7 +3435,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:7563</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:7624</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3467,7 +3468,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:7596</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:7657</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3523,7 +3524,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:7758</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:7819</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3560,7 +3561,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:7798</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:7859</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3620,7 +3621,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:7965</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:8026</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3646,7 +3647,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:7999</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:8060</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3695,7 +3696,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:8170</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:8231</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3721,7 +3722,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:8200</li>
+									<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:8261</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3768,7 +3769,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 					<div class="tsd-signature tsd-kind-icon">api<wbr>Paths<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">object</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:764</li>
+							<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:765</li>
 						</ul>
 					</aside>
 					<section class="tsd-panel tsd-member tsd-kind-variable tsd-parent-kind-object-literal">
@@ -3777,7 +3778,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">add<wbr>Coupon<wbr>ToBasket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/coupons&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:765</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:766</li>
 							</ul>
 						</aside>
 					</section>
@@ -3787,7 +3788,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">add<wbr>Gift<wbr>Certificate<wbr>Item<wbr>ToBasket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/gift-certificate-items&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:766</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:767</li>
 							</ul>
 						</aside>
 					</section>
@@ -3797,7 +3798,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">add<wbr>Item<wbr>ToBasket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/items&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:767</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:768</li>
 							</ul>
 						</aside>
 					</section>
@@ -3807,7 +3808,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">add<wbr>Payment<wbr>Instrument<wbr>ToBasket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/payment-instruments&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:768</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:769</li>
 							</ul>
 						</aside>
 					</section>
@@ -3817,7 +3818,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">add<wbr>Price<wbr>Adjustment<wbr>ToBasket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/price-adjustments&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:769</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:770</li>
 							</ul>
 						</aside>
 					</section>
@@ -3827,7 +3828,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">add<wbr>Price<wbr>Books<wbr>ToBasket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/price-books&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:770</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:771</li>
 							</ul>
 						</aside>
 					</section>
@@ -3837,7 +3838,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">add<wbr>Taxes<wbr>For<wbr>Basket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/taxes&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:771</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:772</li>
 							</ul>
 						</aside>
 					</section>
@@ -3847,7 +3848,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">add<wbr>Taxes<wbr>For<wbr>Basket<wbr>Item<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/items/{itemId}/taxes&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:772</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:773</li>
 							</ul>
 						</aside>
 					</section>
@@ -3857,7 +3858,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">create<wbr>Basket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:773</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:774</li>
 							</ul>
 						</aside>
 					</section>
@@ -3867,7 +3868,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">create<wbr>Shipment<wbr>For<wbr>Basket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/shipments&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:774</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:775</li>
 							</ul>
 						</aside>
 					</section>
@@ -3877,7 +3878,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">delete<wbr>Basket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:775</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:776</li>
 							</ul>
 						</aside>
 					</section>
@@ -3887,7 +3888,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Basket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:776</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:777</li>
 							</ul>
 						</aside>
 					</section>
@@ -3897,7 +3898,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Payment<wbr>Methods<wbr>For<wbr>Basket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/payment-methods&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:777</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:778</li>
 							</ul>
 						</aside>
 					</section>
@@ -3907,7 +3908,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Price<wbr>Books<wbr>For<wbr>Basket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/price-books&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:778</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:779</li>
 							</ul>
 						</aside>
 					</section>
@@ -3917,7 +3918,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Shipping<wbr>Methods<wbr>For<wbr>Shipment<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/shipments/{shipmentId}/shipping-methods&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:779</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:780</li>
 							</ul>
 						</aside>
 					</section>
@@ -3927,7 +3928,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Taxes<wbr>From<wbr>Basket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/taxes&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:780</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:781</li>
 							</ul>
 						</aside>
 					</section>
@@ -3937,7 +3938,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">merge<wbr>Basket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/actions/merge&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:781</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:782</li>
 							</ul>
 						</aside>
 					</section>
@@ -3947,7 +3948,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">remove<wbr>Coupon<wbr>From<wbr>Basket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/coupons/{couponItemId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:782</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:783</li>
 							</ul>
 						</aside>
 					</section>
@@ -3957,7 +3958,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">remove<wbr>Gift<wbr>Certificate<wbr>Item<wbr>From<wbr>Basket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/gift-certificate-items/{giftCertificateItemId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:783</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:784</li>
 							</ul>
 						</aside>
 					</section>
@@ -3967,7 +3968,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">remove<wbr>Item<wbr>From<wbr>Basket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/items/{itemId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:784</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:785</li>
 							</ul>
 						</aside>
 					</section>
@@ -3977,7 +3978,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">remove<wbr>Payment<wbr>Instrument<wbr>From<wbr>Basket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/payment-instruments/{paymentInstrumentId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:785</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:786</li>
 							</ul>
 						</aside>
 					</section>
@@ -3987,7 +3988,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">remove<wbr>Price<wbr>Adjustment<wbr>From<wbr>Basket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/price-adjustments/{priceAdjustmentId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:786</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:787</li>
 							</ul>
 						</aside>
 					</section>
@@ -3997,7 +3998,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">remove<wbr>Shipment<wbr>From<wbr>Basket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/shipments/{shipmentId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:787</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:788</li>
 							</ul>
 						</aside>
 					</section>
@@ -4007,7 +4008,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">transfer<wbr>Basket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/actions/transfer&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:788</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:789</li>
 							</ul>
 						</aside>
 					</section>
@@ -4017,7 +4018,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">update<wbr>AsAgent<wbr>Basket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/agent&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:789</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:790</li>
 							</ul>
 						</aside>
 					</section>
@@ -4027,7 +4028,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">update<wbr>AsStorefront<wbr>Basket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/storefront&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:790</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:791</li>
 							</ul>
 						</aside>
 					</section>
@@ -4037,7 +4038,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">update<wbr>Basket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:791</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:792</li>
 							</ul>
 						</aside>
 					</section>
@@ -4047,7 +4048,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">update<wbr>Billing<wbr>Address<wbr>For<wbr>Basket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/billing-address&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:792</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:793</li>
 							</ul>
 						</aside>
 					</section>
@@ -4057,7 +4058,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">update<wbr>Customer<wbr>For<wbr>Basket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/customer&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:793</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:794</li>
 							</ul>
 						</aside>
 					</section>
@@ -4067,7 +4068,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">update<wbr>Gift<wbr>Certificate<wbr>Item<wbr>InBasket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/gift-certificate-items/{giftCertificateItemId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:794</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:795</li>
 							</ul>
 						</aside>
 					</section>
@@ -4077,7 +4078,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">update<wbr>Item<wbr>InBasket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/items/{itemId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:795</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:796</li>
 							</ul>
 						</aside>
 					</section>
@@ -4087,7 +4088,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">update<wbr>Items<wbr>InBasket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/items&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:796</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:797</li>
 							</ul>
 						</aside>
 					</section>
@@ -4097,7 +4098,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">update<wbr>Payment<wbr>Instrument<wbr>InBasket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/payment-instruments/{paymentInstrumentId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:797</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:798</li>
 							</ul>
 						</aside>
 					</section>
@@ -4107,7 +4108,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">update<wbr>Price<wbr>Adjustment<wbr>InBasket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/price-adjustments/{priceAdjustmentId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:798</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:799</li>
 							</ul>
 						</aside>
 					</section>
@@ -4117,7 +4118,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">update<wbr>Shipment<wbr>For<wbr>Basket<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/shipments/{shipmentId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:799</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:800</li>
 							</ul>
 						</aside>
 					</section>
@@ -4127,7 +4128,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">update<wbr>Shipping<wbr>Address<wbr>For<wbr>Shipment<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/shipments/{shipmentId}/shipping-address&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:800</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:801</li>
 							</ul>
 						</aside>
 					</section>
@@ -4137,7 +4138,7 @@ TaxMgr.applyExternalTaxation( basket ); <span class="hljs-comment">// apply the 
 						<div class="tsd-signature tsd-kind-icon">update<wbr>Shipping<wbr>Method<wbr>For<wbr>Shipment<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/baskets/{basketId}/shipments/{shipmentId}/shipping-method&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:801</li>
+								<li>Defined in src/lib/shopperBaskets/apis/DefaultApi.ts:802</li>
 							</ul>
 						</aside>
 					</section>

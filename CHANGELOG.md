@@ -2,8 +2,49 @@
 
 ## v5.9.0
 
+### API Versions
+
+| API Name | API Version |
+|----------|-------------|
+| shopper-login | 1.50.2 |
+| shopper-availability | 1.4.3 |
+| shopper-baskets | 1.12.3 |
+| shopper-baskets | 2.14.0 |
+| shopper-configurations | 1.4.3 |
+| shopper-consents | 1.2.3 |
+| shopper-context | 1.1.5 |
+| shopper-customers | 1.14.0 |
+| shopper-delivery-estimates | 1.2.3 |
+| shopper-experience | 1.8.1 |
+| shopper-gift-certificates | 1.3.3 |
+| shopper-orders | 1.25.0 |
+| shopper-payments | 1.7.3 |
+| shopper-products | 1.16.0 |
+| shopper-promotions | 1.4.3 |
+| shopper-search | 1.15.3 |
+| shopper-seo | 1.5.1 |
+| shopper-stores | 1.4.3 |
+
+
+### Features
+
+- Update all Shopper APIs to the versions shipped with ECOM 27.1 (see the table above).
+- New endpoints:
+  - Shopper SEO: `getPageMetaTags` (`GET /organizations/{organizationId}/page-meta-tags/{scope}`).
+  - Shopper Experience: `GET /organizations/{organizationId}/slots/{slotId}`.
+  - Shopper Orders: `POST /organizations/{organizationId}/orders/{orderNo}/actions/attempt-transition`.
+- Shopper Baskets v2, Shopper Customers and Shopper Orders request bodies accept new optional properties, such as `customerPaymentInstrumentId` and extra payer details (`payerEmail`, `payerPhone`, `paymentCategory`) on payment instruments.
+- Shopper Login adds the optional `sfdc_usid` header to its token endpoints and the `ShopperClientContextToken` security scheme. Shopper Experience adds the optional `sfdc_shopper_context` header.
+- The `chatgpt` and `gemini` values are added to the `channelType` response property of Shopper Customers `getCustomerOrders` and `getCustomerBaskets`. Code that switches exhaustively over `channelType` must handle them.
+
+### Other Changes
+
+- The optional `sfdc_dw_dnt` header parameter is removed from the Shopper Products, Shopper Orders and Shopper Experience API specifications. The SDK's own Do Not Track support (the `dnt` option) is unchanged.
+- The Shopper Login specification is now version 1.50.2, the version shipped with ECOM 27.1. It lists a lower number than 1.51.0 because 1.51.0 was a hand-supplied version of the same specification. The passwordless token request already requires `channel_id` and `login_id` in 1.50.2, so behavior is unchanged.
+
 ### Bug Fixes
 
+- Fix the generated model type for a schema that has an inline enum property and also a schema-level `oneOf` of `required` constraints (for example Shopper Orders `OmsChange`). It referenced an enum type that was never declared, which failed the TypeScript build.
 - Fix the generated `PathParameters` type for operations whose path parameter is an inline enum. It referenced an enum type that was never declared (for example `ScopeEnum`), which failed the TypeScript build. It now uses the declared type (for example `GetPageMetaTagsScopeEnum`).
 
 ## v5.8.0

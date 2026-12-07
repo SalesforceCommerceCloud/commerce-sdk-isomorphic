@@ -1,4 +1,4 @@
-# APIs for ECOM v26.10
+# APIs for ECOM v27.1
 # <assetId>-vN=<location of the API's bundle in ECOM, <type>/<family>/<api>/vN>
 # auth-oas-v1 was formerly Shopper Login
 # auth-oas-v1: apis/auth-oas-1.51.0 was supplied by hand because ECOM's auth bundle does not yet require channel_id and login_id on passwordless/token. A full refresh would replace it with that bundle, so until ECOM catches up, update other APIs with --api instead.
