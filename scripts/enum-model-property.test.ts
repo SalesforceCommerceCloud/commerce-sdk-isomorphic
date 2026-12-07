@@ -16,6 +16,7 @@ describe('generated code for a model with an inline-enum property and a schema-l
   const templateDir = path.join(__dirname, '../templatesOas');
   let outputDir: string;
   let generatedModel: string;
+  let generatedIndex: string;
 
   beforeAll(() => {
     outputDir = fs.mkdtempSync(path.join(os.tmpdir(), 'enum-model-property-'));
@@ -29,6 +30,7 @@ describe('generated code for a model with an inline-enum property and a schema-l
       path.join(outputDir, 'models/Change.ts'),
       'utf8'
     );
+    generatedIndex = fs.readFileSync(path.join(outputDir, 'index.ts'), 'utf8');
   }, 120000);
 
   afterAll(() => {
@@ -38,5 +40,9 @@ describe('generated code for a model with an inline-enum property and a schema-l
   it('declares the enum type the property refers to', () => {
     expect(generatedModel).toContain('type: ChangeTypeEnum;');
     expect(generatedModel).toContain('export type ChangeTypeEnum =');
+  });
+
+  it('re-exports the enum type from the public types namespace', () => {
+    expect(generatedIndex).toContain('export type ChangeTypeEnum =');
   });
 });

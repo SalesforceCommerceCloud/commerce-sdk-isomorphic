@@ -2,6 +2,8 @@
 
 ## v5.9.0
 
+_ECOM v27.1_
+
 ### API Versions
 
 | API Name | API Version |
@@ -34,7 +36,7 @@
   - Shopper Experience: `GET /organizations/{organizationId}/slots/{slotId}`.
   - Shopper Orders: `POST /organizations/{organizationId}/orders/{orderNo}/actions/attempt-transition`.
 - Shopper Baskets v2, Shopper Customers and Shopper Orders request bodies accept new optional properties, such as `customerPaymentInstrumentId` and extra payer details (`payerEmail`, `payerPhone`, `paymentCategory`) on payment instruments.
-- Shopper Login adds the optional `sfdc_usid` header to its token endpoints and the `ShopperClientContextToken` security scheme. Shopper Experience adds the optional `sfdc_shopper_context` header.
+- Shopper Login adds the `sfdc_usid` header to its token endpoints and the `ShopperClientContextToken` security scheme. The header is optional in the specification, but its description says it is required for endpoints secured with that scheme, so callers using that scheme should send it. Shopper Experience adds the optional `sfdc_shopper_context` header.
 - The `chatgpt` and `gemini` values are added to the `channelType` response property of Shopper Customers `getCustomerOrders` and `getCustomerBaskets`. Code that switches exhaustively over `channelType` must handle them.
 
 ### Other Changes
