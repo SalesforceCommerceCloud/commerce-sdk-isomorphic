@@ -11,6 +11,10 @@ import {generateFromOas} from '@commerce-apps/raml-toolkit';
 
 // Runs the real openapi-generator (needs a JDK and node_modules/.bin on PATH, as under `yarn test`)
 // because the bug lives in the Mustache templates, which only the generator evaluates.
+// A duplicate `export type` fails the SDK build, so assert exactly one rather than at least one.
+const countDeclarations = (source: string): number =>
+  source.split('export type ChangeTypeEnum =').length - 1;
+
 describe('generated code for a model with an inline-enum property and a schema-level oneOf', () => {
   const fixtureSpec = path.join(__dirname, 'fixtures/enum-model-property.yaml');
   const templateDir = path.join(__dirname, '../templatesOas');
@@ -39,10 +43,10 @@ describe('generated code for a model with an inline-enum property and a schema-l
 
   it('declares the enum type the property refers to', () => {
     expect(generatedModel).toContain('type: ChangeTypeEnum;');
-    expect(generatedModel).toContain('export type ChangeTypeEnum =');
+    expect(countDeclarations(generatedModel)).toBe(1);
   });
 
   it('re-exports the enum type from the public types namespace', () => {
-    expect(generatedIndex).toContain('export type ChangeTypeEnum =');
+    expect(countDeclarations(generatedIndex)).toBe(1);
   });
 });
