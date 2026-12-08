@@ -28,6 +28,25 @@ _ECOM v27.1_
 | shopper-stores | 1.4.3 |
 
 
+### :warning: BREAKING CHANGES :warning:
+
+**This release removes 54 exported types, but it is published as a minor version (5.9.0), not a major.** The ECOM 27.1 specifications no longer define the optional `sfdc_dw_dnt` header parameter, so the `*SfdcDwDntEnum` types generated from it are gone: Shopper Baskets v2 (26), Shopper Experience (9), Shopper Orders (12) and Shopper Products (7). Code that imports one of them, for example `ShopperProductsTypes.GetProductSfdcDwDntEnum`, fails to type-check with TS2694. Requests are not affected at runtime.
+
+We version the SDK to track the Commerce APIs it wraps, so API-driven breaking changes ship in minor releases (see v5.8.0). **If you cannot take this change yet, pin `commerce-sdk-isomorphic` to an exact version (`5.8.0`) instead of a `^5` range.**
+
+**Migration**
+
+Remove the type import and write the value as a plain string (`'0'` or `'1'`). If you still send the header, keep passing it through the call's `headers` option. The SDK's own Do Not Track support (the `dnt` option on the SLAS helpers) is unchanged.
+
+```ts
+// 5.8.0
+const dnt: ShopperProductsTypes.GetProductSfdcDwDntEnum = '1';
+await shopperProducts.getProduct({parameters: {id}, headers: {sfdc_dw_dnt: dnt}});
+
+// 5.9.0
+await shopperProducts.getProduct({parameters: {id}, headers: {sfdc_dw_dnt: '1'}});
+```
+
 ### Features
 
 - Update all Shopper APIs to the versions shipped with ECOM 27.1 (see the table above).
@@ -41,7 +60,6 @@ _ECOM v27.1_
 
 ### Other Changes
 
-- The optional `sfdc_dw_dnt` header parameter is removed from the Shopper Products, Shopper Orders and Shopper Experience API specifications. The SDK's own Do Not Track support (the `dnt` option) is unchanged.
 - The Shopper Login specification is now version 1.50.2, the version shipped with ECOM 27.1. It lists a lower number than 1.51.0 because 1.51.0 was a hand-supplied version of the same specification. The passwordless token request already requires `channel_id` and `login_id` in 1.50.2, so behavior is unchanged.
 
 ### Bug Fixes
