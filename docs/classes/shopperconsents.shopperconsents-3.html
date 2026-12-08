@@ -204,7 +204,8 @@
 					<ul>
 						<li>Use single subscription updates for real-time, interactive preference changes.</li>
 						<li>Use bulk operations when updating multiple subscriptions to reduce API calls and improve performance.</li>
-						<li>Only request status information when needed using the expand parameter to reduce latency.*<br /></li>
+						<li>Only request status information when needed using the expand parameter to reduce latency.<br />
+						</li>
 					</ul>
 					<p>Simple example:</p>
 					<pre><code class="language-typescript">  <span class="hljs-keyword">import</span> { ShopperConsents } <span class="hljs-keyword">from</span> <span class="hljs-string">&quot;commerce-sdk-isomorphic&quot;</span>;
@@ -287,7 +288,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:244</li>
+									<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:245</li>
 								</ul>
 							</aside>
 							<h4 class="tsd-parameters-title">Parameters</h4>
@@ -309,7 +310,7 @@
 					<div class="tsd-signature tsd-kind-icon">client<wbr>Config<span class="tsd-signature-symbol">:</span> <a href="clientconfig.clientconfig-1.html" class="tsd-signature-type">ClientConfig</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">ConfigParameters</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol"> &amp; </span><span class="tsd-signature-symbol">{ </span>baseUri<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> }</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:236</li>
+							<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:237</li>
 						</ul>
 					</aside>
 				</section>
@@ -319,7 +320,7 @@
 					<div class="tsd-signature tsd-kind-icon">default<wbr>Base<wbr>Uri<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">"https://{shortCode}.api.commercecloud.salesforce.com/shopper/shopper-consents/v1"</span><span class="tsd-signature-symbol"> = currentBaseUri</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:238</li>
+							<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:239</li>
 						</ul>
 					</aside>
 				</section>
@@ -329,7 +330,7 @@
 					<div class="tsd-signature tsd-kind-icon">param<wbr>Keys<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{ </span>getSubscriptions<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"tags"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"expand"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getSubscriptionsRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateSubscription<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateSubscriptionRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateSubscriptions<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>updateSubscriptionsRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol"> }</span><span class="tsd-signature-symbol"> = {getSubscriptions: [&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;locale&#x27;,&#x27;tags&#x27;,&#x27;expand&#x27;,&#x27;personalized&#x27;,],getSubscriptionsRequired: [&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],updateSubscription: [&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;locale&#x27;,],updateSubscriptionRequired: [&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],updateSubscriptions: [&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;locale&#x27;,],updateSubscriptionsRequired: [&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],} as const</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:253</li>
+							<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:254</li>
 						</ul>
 					</aside>
 					<div class="tsd-type-declaration">
@@ -370,7 +371,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:318</li>
+									<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:323</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -403,7 +404,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:362</li>
+									<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:371</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -459,7 +460,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:526</li>
+									<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:539</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -485,7 +486,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:552</li>
+									<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:565</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -534,7 +535,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:683</li>
+									<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:696</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -560,7 +561,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:709</li>
+									<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:722</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -607,7 +608,7 @@
 					<div class="tsd-signature tsd-kind-icon">api<wbr>Paths<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">object</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:240</li>
+							<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:241</li>
 						</ul>
 					</aside>
 					<section class="tsd-panel tsd-member tsd-kind-variable tsd-parent-kind-object-literal">
@@ -616,7 +617,7 @@
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Subscriptions<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/subscriptions&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:241</li>
+								<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:242</li>
 							</ul>
 						</aside>
 					</section>
@@ -626,7 +627,7 @@
 						<div class="tsd-signature tsd-kind-icon">update<wbr>Subscription<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/subscriptions&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:242</li>
+								<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:243</li>
 							</ul>
 						</aside>
 					</section>
@@ -636,7 +637,7 @@
 						<div class="tsd-signature tsd-kind-icon">update<wbr>Subscriptions<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/subscriptions/actions/bulk&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:243</li>
+								<li>Defined in src/lib/shopperConsents/apis/DefaultApi.ts:244</li>
 							</ul>
 						</aside>
 					</section>

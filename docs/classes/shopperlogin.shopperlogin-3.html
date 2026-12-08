@@ -98,7 +98,8 @@
 						<h2>Related APIs</h2>
 					</a>
 					<ul>
-						<li><a href="https://developer.salesforce.com/docs/commerce/commerce-api/references/auth-admin?meta=Summary">SLAS Admin API</a> — Manage SLAS tenants, clients, and identity providers.*<br /></li>
+						<li><a href="https://developer.salesforce.com/docs/commerce/commerce-api/references/auth-admin?meta=Summary">SLAS Admin API</a> — Manage SLAS tenants, clients, and identity providers.<br />
+						</li>
 					</ul>
 					<p>Simple example:</p>
 					<pre><code class="language-typescript">  <span class="hljs-keyword">import</span> { Auth } <span class="hljs-keyword">from</span> <span class="hljs-string">&quot;commerce-sdk-isomorphic&quot;</span>;
@@ -205,7 +206,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:692</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:693</li>
 								</ul>
 							</aside>
 							<h4 class="tsd-parameters-title">Parameters</h4>
@@ -227,7 +228,7 @@
 					<div class="tsd-signature tsd-kind-icon">client<wbr>Config<span class="tsd-signature-symbol">:</span> <a href="clientconfig.clientconfig-1.html" class="tsd-signature-type">ClientConfig</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">ConfigParameters</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol"> &amp; </span><span class="tsd-signature-symbol">{ </span>baseUri<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> }</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:660</li>
+							<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:661</li>
 						</ul>
 					</aside>
 				</section>
@@ -237,7 +238,7 @@
 					<div class="tsd-signature tsd-kind-icon">default<wbr>Base<wbr>Uri<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">"https://{shortCode}.api.commercecloud.salesforce.com/shopper/auth/v1"</span><span class="tsd-signature-symbol"> = currentBaseUri</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:662</li>
+							<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:663</li>
 						</ul>
 					</aside>
 				</section>
@@ -247,7 +248,7 @@
 					<div class="tsd-signature tsd-kind-icon">param<wbr>Keys<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{ </span>authenticateCustomer<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"redirect_uri"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"response_type"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"state"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"scope"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"usid"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"code_challenge"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>authenticateCustomerRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"redirect_uri"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>authorizeCustomer<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"redirect_uri"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"response_type"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"scope"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"state"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"usid"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"hint"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"code_challenge"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"ui_locales"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>authorizeCustomerRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"redirect_uri"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"response_type"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>authorizePasswordlessCustomer<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"user_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"mode"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"register_customer"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"strict_verify"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"usid"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"callback_uri"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"last_name"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"email"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"first_name"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"phone_number"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"customer_no"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>authorizePasswordlessCustomerRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"user_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"mode"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>authorizeWebauthnRegistration<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"user_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"mode"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"code_challenge"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"callback_uri"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"idp_name"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"hint"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>authorizeWebauthnRegistrationRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"user_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"mode"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>deletePasskeyCredential<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"loginId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"credentialId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>deletePasskeyCredentialRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"loginId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"credentialId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>deletePasskeyUser<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"loginId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>deletePasskeyUserRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"loginId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>finishWebauthnAuthentication<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>finishWebauthnAuthenticationRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>finishWebauthnUserRegistration<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>finishWebauthnUserRegistrationRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getAccessToken<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"grant_type"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"refresh_token"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"code"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"usid"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"redirect_uri"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"code_verifier"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"dnt"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getAccessTokenRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"grant_type"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getJwksUri<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getJwksUriRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getPasskeyUserByLoginId<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"loginId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getPasskeyUserByLoginIdRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"loginId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getPasswordLessAccessToken<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"grant_type"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"hint"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"pwdless_login_token"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"login_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"code_verifier"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getPasswordLessAccessTokenRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"grant_type"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"hint"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"pwdless_login_token"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"login_id"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getPasswordResetToken<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"user_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"mode"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"code_challenge"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"callback_uri"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"idp_name"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"hint"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getPasswordResetTokenRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"user_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"mode"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getSessionBridgeAccessToken<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"code"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"code_verifier"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"dwsid"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"grant_type"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"login_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"dwsgst"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"dwsrst"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"usid"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"dnt"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getSessionBridgeAccessTokenRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"code"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"code_verifier"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"dwsid"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"grant_type"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"login_id"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getTrustedAgentAccessToken<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"code_verifier"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"grant_type"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"login_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"idp_origin"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"agent_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"usid"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"dnt"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"state"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getTrustedAgentAccessTokenRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"code_verifier"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"grant_type"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"login_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"idp_origin"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getTrustedAgentAuthorizationToken<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"login_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"idp_origin"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"redirect_uri"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"response_type"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"code_challenge"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getTrustedAgentAuthorizationTokenRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"login_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"idp_origin"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"redirect_uri"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"response_type"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getTrustedSystemAccessToken<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"grant_type"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"hint"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"login_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"idp_origin"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"usid"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"email_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"dnt"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getTrustedSystemAccessTokenRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"grant_type"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"hint"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"login_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"idp_origin"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getUserInfo<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"idpValidate"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getUserInfoRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getWellknownOpenidConfiguration<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getWellknownOpenidConfigurationRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>introspectToken<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"token"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"token_type_hint"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>introspectTokenRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"token"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>logoutCustomer<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"refresh_token"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"hint"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>logoutCustomerRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"refresh_token"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>requestOtp<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"user_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"mode"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"email"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"callback_uri"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>requestOtpRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"user_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"mode"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>resetPassword<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"pwd_action_token"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"user_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"code_verifier"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"new_password"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"hint"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>resetPasswordRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"pwd_action_token"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"user_id"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>revokeToken<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"token"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"token_type_hint"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>revokeTokenRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"token"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>startWebauthnAuthentication<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"tenant_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"user_id"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>startWebauthnAuthenticationRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>startWebauthnUserRegistration<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"pwd_action_token"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"user_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"display_name"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"nick_name"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>startWebauthnUserRegistrationRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"pwd_action_token"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"user_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>verifyOtp<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"pwd_action_token"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"user_id"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>verifyOtpRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"pwd_action_token"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"client_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"channel_id"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"user_id"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol"> }</span><span class="tsd-signature-symbol"> = {authenticateCustomer: [&#x27;organizationId&#x27;,&#x27;redirect_uri&#x27;,&#x27;channel_id&#x27;,&#x27;client_id&#x27;,&#x27;response_type&#x27;,&#x27;state&#x27;,&#x27;scope&#x27;,&#x27;usid&#x27;,&#x27;code_challenge&#x27;,],authenticateCustomerRequired: [&#x27;organizationId&#x27;,&#x27;redirect_uri&#x27;,&#x27;channel_id&#x27;,],authorizeCustomer: [&#x27;organizationId&#x27;,&#x27;redirect_uri&#x27;,&#x27;response_type&#x27;,&#x27;client_id&#x27;,&#x27;scope&#x27;,&#x27;state&#x27;,&#x27;usid&#x27;,&#x27;hint&#x27;,&#x27;channel_id&#x27;,&#x27;code_challenge&#x27;,&#x27;ui_locales&#x27;,],authorizeCustomerRequired: [&#x27;organizationId&#x27;,&#x27;redirect_uri&#x27;,&#x27;response_type&#x27;,&#x27;client_id&#x27;,],authorizePasswordlessCustomer: [&#x27;organizationId&#x27;,&#x27;user_id&#x27;,&#x27;mode&#x27;,&#x27;channel_id&#x27;,&#x27;register_customer&#x27;,&#x27;strict_verify&#x27;,&#x27;locale&#x27;,&#x27;usid&#x27;,&#x27;callback_uri&#x27;,&#x27;last_name&#x27;,&#x27;email&#x27;,&#x27;first_name&#x27;,&#x27;phone_number&#x27;,&#x27;customer_no&#x27;,],authorizePasswordlessCustomerRequired: [&#x27;organizationId&#x27;,&#x27;user_id&#x27;,&#x27;mode&#x27;,&#x27;channel_id&#x27;,],authorizeWebauthnRegistration: [&#x27;organizationId&#x27;,&#x27;user_id&#x27;,&#x27;mode&#x27;,&#x27;channel_id&#x27;,&#x27;locale&#x27;,&#x27;client_id&#x27;,&#x27;code_challenge&#x27;,&#x27;callback_uri&#x27;,&#x27;idp_name&#x27;,&#x27;hint&#x27;,],authorizeWebauthnRegistrationRequired: [&#x27;organizationId&#x27;,&#x27;user_id&#x27;,&#x27;mode&#x27;,&#x27;channel_id&#x27;,],deletePasskeyCredential: [&#x27;organizationId&#x27;,&#x27;channel_id&#x27;,&#x27;loginId&#x27;,&#x27;credentialId&#x27;,],deletePasskeyCredentialRequired: [&#x27;organizationId&#x27;,&#x27;channel_id&#x27;,&#x27;loginId&#x27;,&#x27;credentialId&#x27;,],deletePasskeyUser: [&#x27;organizationId&#x27;,&#x27;channel_id&#x27;,&#x27;loginId&#x27;,],deletePasskeyUserRequired: [&#x27;organizationId&#x27;,&#x27;channel_id&#x27;,&#x27;loginId&#x27;,],finishWebauthnAuthentication: [&#x27;organizationId&#x27;,],finishWebauthnAuthenticationRequired: [&#x27;organizationId&#x27;,],finishWebauthnUserRegistration: [&#x27;organizationId&#x27;,],finishWebauthnUserRegistrationRequired: [&#x27;organizationId&#x27;,],getAccessToken: [&#x27;organizationId&#x27;,&#x27;grant_type&#x27;,&#x27;refresh_token&#x27;,&#x27;code&#x27;,&#x27;usid&#x27;,&#x27;redirect_uri&#x27;,&#x27;code_verifier&#x27;,&#x27;client_id&#x27;,&#x27;channel_id&#x27;,&#x27;dnt&#x27;,],getAccessTokenRequired: [&#x27;organizationId&#x27;,&#x27;grant_type&#x27;,],getJwksUri: [&#x27;organizationId&#x27;,],getJwksUriRequired: [&#x27;organizationId&#x27;,],getPasskeyUserByLoginId: [&#x27;organizationId&#x27;,&#x27;channel_id&#x27;,&#x27;loginId&#x27;,],getPasskeyUserByLoginIdRequired: [&#x27;organizationId&#x27;,&#x27;channel_id&#x27;,&#x27;loginId&#x27;,],getPasswordLessAccessToken: [&#x27;organizationId&#x27;,&#x27;grant_type&#x27;,&#x27;hint&#x27;,&#x27;pwdless_login_token&#x27;,&#x27;channel_id&#x27;,&#x27;login_id&#x27;,&#x27;client_id&#x27;,&#x27;code_verifier&#x27;,],getPasswordLessAccessTokenRequired: [&#x27;organizationId&#x27;,&#x27;grant_type&#x27;,&#x27;hint&#x27;,&#x27;pwdless_login_token&#x27;,&#x27;channel_id&#x27;,&#x27;login_id&#x27;,],getPasswordResetToken: [&#x27;organizationId&#x27;,&#x27;user_id&#x27;,&#x27;mode&#x27;,&#x27;channel_id&#x27;,&#x27;locale&#x27;,&#x27;client_id&#x27;,&#x27;code_challenge&#x27;,&#x27;callback_uri&#x27;,&#x27;idp_name&#x27;,&#x27;hint&#x27;,],getPasswordResetTokenRequired: [&#x27;organizationId&#x27;,&#x27;user_id&#x27;,&#x27;mode&#x27;,&#x27;channel_id&#x27;,],getSessionBridgeAccessToken: [&#x27;organizationId&#x27;,&#x27;code&#x27;,&#x27;client_id&#x27;,&#x27;channel_id&#x27;,&#x27;code_verifier&#x27;,&#x27;dwsid&#x27;,&#x27;grant_type&#x27;,&#x27;login_id&#x27;,&#x27;dwsgst&#x27;,&#x27;dwsrst&#x27;,&#x27;usid&#x27;,&#x27;dnt&#x27;,],getSessionBridgeAccessTokenRequired: [&#x27;organizationId&#x27;,&#x27;code&#x27;,&#x27;client_id&#x27;,&#x27;channel_id&#x27;,&#x27;code_verifier&#x27;,&#x27;dwsid&#x27;,&#x27;grant_type&#x27;,&#x27;login_id&#x27;,],getTrustedAgentAccessToken: [&#x27;organizationId&#x27;,&#x27;client_id&#x27;,&#x27;channel_id&#x27;,&#x27;code_verifier&#x27;,&#x27;grant_type&#x27;,&#x27;login_id&#x27;,&#x27;idp_origin&#x27;,&#x27;agent_id&#x27;,&#x27;usid&#x27;,&#x27;dnt&#x27;,&#x27;state&#x27;,],getTrustedAgentAccessTokenRequired: [&#x27;organizationId&#x27;,&#x27;client_id&#x27;,&#x27;channel_id&#x27;,&#x27;code_verifier&#x27;,&#x27;grant_type&#x27;,&#x27;login_id&#x27;,&#x27;idp_origin&#x27;,],getTrustedAgentAuthorizationToken: [&#x27;organizationId&#x27;,&#x27;client_id&#x27;,&#x27;channel_id&#x27;,&#x27;login_id&#x27;,&#x27;idp_origin&#x27;,&#x27;redirect_uri&#x27;,&#x27;response_type&#x27;,&#x27;code_challenge&#x27;,],getTrustedAgentAuthorizationTokenRequired: [&#x27;organizationId&#x27;,&#x27;client_id&#x27;,&#x27;channel_id&#x27;,&#x27;login_id&#x27;,&#x27;idp_origin&#x27;,&#x27;redirect_uri&#x27;,&#x27;response_type&#x27;,],getTrustedSystemAccessToken: [&#x27;organizationId&#x27;,&#x27;grant_type&#x27;,&#x27;hint&#x27;,&#x27;login_id&#x27;,&#x27;idp_origin&#x27;,&#x27;client_id&#x27;,&#x27;channel_id&#x27;,&#x27;usid&#x27;,&#x27;email_id&#x27;,&#x27;dnt&#x27;,],getTrustedSystemAccessTokenRequired: [&#x27;organizationId&#x27;,&#x27;grant_type&#x27;,&#x27;hint&#x27;,&#x27;login_id&#x27;,&#x27;idp_origin&#x27;,&#x27;client_id&#x27;,&#x27;channel_id&#x27;,],getUserInfo: [&#x27;organizationId&#x27;,&#x27;channel_id&#x27;,&#x27;idpValidate&#x27;,],getUserInfoRequired: [&#x27;organizationId&#x27;,],getWellknownOpenidConfiguration: [&#x27;organizationId&#x27;,],getWellknownOpenidConfigurationRequired: [&#x27;organizationId&#x27;,],introspectToken: [&#x27;organizationId&#x27;,&#x27;token&#x27;,&#x27;token_type_hint&#x27;,],introspectTokenRequired: [&#x27;organizationId&#x27;,&#x27;token&#x27;,],logoutCustomer: [&#x27;organizationId&#x27;,&#x27;client_id&#x27;,&#x27;refresh_token&#x27;,&#x27;channel_id&#x27;,&#x27;hint&#x27;,],logoutCustomerRequired: [&#x27;organizationId&#x27;,&#x27;client_id&#x27;,&#x27;refresh_token&#x27;,],requestOtp: [&#x27;organizationId&#x27;,&#x27;client_id&#x27;,&#x27;channel_id&#x27;,&#x27;user_id&#x27;,&#x27;mode&#x27;,&#x27;email&#x27;,&#x27;callback_uri&#x27;,&#x27;locale&#x27;,],requestOtpRequired: [&#x27;organizationId&#x27;,&#x27;client_id&#x27;,&#x27;channel_id&#x27;,&#x27;user_id&#x27;,&#x27;mode&#x27;,],resetPassword: [&#x27;organizationId&#x27;,&#x27;client_id&#x27;,&#x27;pwd_action_token&#x27;,&#x27;channel_id&#x27;,&#x27;user_id&#x27;,&#x27;code_verifier&#x27;,&#x27;new_password&#x27;,&#x27;hint&#x27;,],resetPasswordRequired: [&#x27;organizationId&#x27;,&#x27;client_id&#x27;,&#x27;pwd_action_token&#x27;,&#x27;channel_id&#x27;,&#x27;user_id&#x27;,],revokeToken: [&#x27;organizationId&#x27;,&#x27;token&#x27;,&#x27;token_type_hint&#x27;,],revokeTokenRequired: [&#x27;organizationId&#x27;,&#x27;token&#x27;,],startWebauthnAuthentication: [&#x27;organizationId&#x27;,&#x27;client_id&#x27;,&#x27;channel_id&#x27;,&#x27;tenant_id&#x27;,&#x27;user_id&#x27;,],startWebauthnAuthenticationRequired: [&#x27;organizationId&#x27;,&#x27;client_id&#x27;,&#x27;channel_id&#x27;,],startWebauthnUserRegistration: [&#x27;organizationId&#x27;,&#x27;pwd_action_token&#x27;,&#x27;user_id&#x27;,&#x27;channel_id&#x27;,&#x27;client_id&#x27;,&#x27;display_name&#x27;,&#x27;nick_name&#x27;,],startWebauthnUserRegistrationRequired: [&#x27;organizationId&#x27;,&#x27;pwd_action_token&#x27;,&#x27;user_id&#x27;,&#x27;channel_id&#x27;,],verifyOtp: [&#x27;organizationId&#x27;,&#x27;pwd_action_token&#x27;,&#x27;client_id&#x27;,&#x27;channel_id&#x27;,&#x27;user_id&#x27;,],verifyOtpRequired: [&#x27;organizationId&#x27;,&#x27;pwd_action_token&#x27;,&#x27;client_id&#x27;,&#x27;channel_id&#x27;,&#x27;user_id&#x27;,],} as const</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:701</li>
+							<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:702</li>
 						</ul>
 					</aside>
 					<div class="tsd-type-declaration">
@@ -432,7 +433,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:1119</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:1120</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -468,7 +469,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:1160</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:1161</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -527,7 +528,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:1319</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:1320</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -554,7 +555,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:1378</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:1379</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -604,7 +605,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:1611</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:1612</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -630,7 +631,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:1653</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:1654</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -679,7 +680,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:1808</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:1809</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -708,7 +709,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:1843</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:1844</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -760,7 +761,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:1976</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:1977</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -790,7 +791,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:2008</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:2009</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -843,7 +844,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:2161</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:2162</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -873,7 +874,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:2191</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:2192</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -926,7 +927,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:2330</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:2331</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -954,7 +955,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:2356</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:2357</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1005,7 +1006,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:2474</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:2475</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1033,7 +1034,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:2500</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:2501</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1084,7 +1085,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:2708</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:2709</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1270,7 +1271,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:2822</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:2823</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1479,7 +1480,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:3028</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:3029</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1507,7 +1508,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:3053</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:3054</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1558,7 +1559,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:3169</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:3170</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1587,7 +1588,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:3198</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:3199</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1639,7 +1640,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:3408</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:3409</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -1819,7 +1820,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:3508</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:3509</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2022,7 +2023,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:3705</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:3706</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2048,7 +2049,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:3736</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:3737</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2097,7 +2098,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:3876</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:3877</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2127,7 +2128,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:3917</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:3918</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2180,7 +2181,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:4058</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:4059</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2207,7 +2208,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:4092</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:4093</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2257,7 +2258,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:4235</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:4236</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2283,7 +2284,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:4284</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:4285</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2332,7 +2333,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:4566</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:4567</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2514,7 +2515,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:4674</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:4675</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2719,7 +2720,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:4874</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:4875</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2745,7 +2746,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:4901</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:4902</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2794,7 +2795,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5024</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5025</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2820,7 +2821,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5044</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5045</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2869,7 +2870,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5151</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5152</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2895,7 +2896,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5175</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5176</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2944,7 +2945,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5300</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5301</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -2972,7 +2973,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5338</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5339</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3023,7 +3024,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5501</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5502</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3051,7 +3052,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5533</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5534</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3102,7 +3103,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5662</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5663</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3128,7 +3129,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5691</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5692</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3177,7 +3178,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5812</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5813</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3203,7 +3204,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5836</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5837</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3252,7 +3253,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5956</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5957</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3280,7 +3281,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5986</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:5987</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3331,7 +3332,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:6114</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:6115</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3359,7 +3360,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:6146</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:6147</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3410,7 +3411,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:6270</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:6271</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3436,7 +3437,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:6296</li>
+									<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:6297</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -3483,7 +3484,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 					<div class="tsd-signature tsd-kind-icon">api<wbr>Paths<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">object</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:664</li>
+							<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:665</li>
 						</ul>
 					</aside>
 					<section class="tsd-panel tsd-member tsd-kind-variable tsd-parent-kind-object-literal">
@@ -3492,7 +3493,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">authenticate<wbr>Customer<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/login&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:665</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:666</li>
 							</ul>
 						</aside>
 					</section>
@@ -3502,7 +3503,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">authorize<wbr>Customer<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/authorize&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:666</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:667</li>
 							</ul>
 						</aside>
 					</section>
@@ -3512,7 +3513,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">authorize<wbr>Passwordless<wbr>Customer<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/passwordless/login&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:667</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:668</li>
 							</ul>
 						</aside>
 					</section>
@@ -3522,7 +3523,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">authorize<wbr>Webauthn<wbr>Registration<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/webauthn/register/authorize&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:668</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:669</li>
 							</ul>
 						</aside>
 					</section>
@@ -3532,7 +3533,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">delete<wbr>Passkey<wbr>Credential<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/webauthn/passkey/user/{loginId}/credentials/{credentialId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:669</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:670</li>
 							</ul>
 						</aside>
 					</section>
@@ -3542,7 +3543,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">delete<wbr>Passkey<wbr>User<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/webauthn/passkey/user/{loginId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:670</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:671</li>
 							</ul>
 						</aside>
 					</section>
@@ -3552,7 +3553,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">finish<wbr>Webauthn<wbr>Authentication<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/webauthn/authenticate/finish&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:671</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:672</li>
 							</ul>
 						</aside>
 					</section>
@@ -3562,7 +3563,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">finish<wbr>Webauthn<wbr>User<wbr>Registration<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/webauthn/register/finish&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:672</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:673</li>
 							</ul>
 						</aside>
 					</section>
@@ -3572,7 +3573,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Access<wbr>Token<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/token&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:673</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:674</li>
 							</ul>
 						</aside>
 					</section>
@@ -3582,7 +3583,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Jwks<wbr>Uri<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/jwks&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:674</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:675</li>
 							</ul>
 						</aside>
 					</section>
@@ -3592,7 +3593,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Passkey<wbr>User<wbr>ByLogin<wbr>Id<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/webauthn/passkey/user/{loginId}&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:675</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:676</li>
 							</ul>
 						</aside>
 					</section>
@@ -3602,7 +3603,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Password<wbr>Less<wbr>Access<wbr>Token<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/passwordless/token&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:676</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:677</li>
 							</ul>
 						</aside>
 					</section>
@@ -3612,7 +3613,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Password<wbr>Reset<wbr>Token<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/password/reset&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:677</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:678</li>
 							</ul>
 						</aside>
 					</section>
@@ -3622,7 +3623,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Session<wbr>Bridge<wbr>Access<wbr>Token<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/session-bridge/token&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:678</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:679</li>
 							</ul>
 						</aside>
 					</section>
@@ -3632,7 +3633,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Trusted<wbr>Agent<wbr>Access<wbr>Token<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/trusted-agent/token&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:679</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:680</li>
 							</ul>
 						</aside>
 					</section>
@@ -3642,7 +3643,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Trusted<wbr>Agent<wbr>Authorization<wbr>Token<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/trusted-agent/authorize&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:680</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:681</li>
 							</ul>
 						</aside>
 					</section>
@@ -3652,7 +3653,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Trusted<wbr>System<wbr>Access<wbr>Token<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/trusted-system/token&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:681</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:682</li>
 							</ul>
 						</aside>
 					</section>
@@ -3662,7 +3663,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">get<wbr>User<wbr>Info<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/userinfo&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:682</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:683</li>
 							</ul>
 						</aside>
 					</section>
@@ -3672,7 +3673,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Wellknown<wbr>Openid<wbr>Configuration<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/.well-known/openid-configuration&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:683</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:684</li>
 							</ul>
 						</aside>
 					</section>
@@ -3682,7 +3683,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">introspect<wbr>Token<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/introspect&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:684</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:685</li>
 							</ul>
 						</aside>
 					</section>
@@ -3692,7 +3693,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">logout<wbr>Customer<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/logout&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:685</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:686</li>
 							</ul>
 						</aside>
 					</section>
@@ -3702,7 +3703,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">request<wbr>Otp<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/otp/request&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:686</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:687</li>
 							</ul>
 						</aside>
 					</section>
@@ -3712,7 +3713,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">reset<wbr>Password<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/password/action&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:687</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:688</li>
 							</ul>
 						</aside>
 					</section>
@@ -3722,7 +3723,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">revoke<wbr>Token<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/revoke&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:688</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:689</li>
 							</ul>
 						</aside>
 					</section>
@@ -3732,7 +3733,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">start<wbr>Webauthn<wbr>Authentication<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/webauthn/authenticate/start&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:689</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:690</li>
 							</ul>
 						</aside>
 					</section>
@@ -3742,7 +3743,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">start<wbr>Webauthn<wbr>User<wbr>Registration<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/webauthn/register/start&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:690</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:691</li>
 							</ul>
 						</aside>
 					</section>
@@ -3752,7 +3753,7 @@ Meaning only 31 characters remain for uido <span class="hljs-code">+ upn +</span
 						<div class="tsd-signature tsd-kind-icon">verify<wbr>Otp<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/oauth2/otp/verify&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:691</li>
+								<li>Defined in src/lib/shopperLogin/apis/DefaultApi.ts:692</li>
 							</ul>
 						</aside>
 					</section>

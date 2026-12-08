@@ -159,7 +159,8 @@
 						<h2>Related APIs</h2>
 					</a>
 					<ul>
-						<li><a href="https://developer.salesforce.com/docs/commerce/commerce-api/references/stores?meta=Summary">Stores (Admin)</a> — Manage store records and attributes.*<br /></li>
+						<li><a href="https://developer.salesforce.com/docs/commerce/commerce-api/references/stores?meta=Summary">Stores (Admin)</a> — Manage store records and attributes.<br />
+						</li>
 					</ul>
 					<p>Simple example:</p>
 					<pre><code class="language-typescript">  <span class="hljs-keyword">import</span> { ShopperStores } <span class="hljs-keyword">from</span> <span class="hljs-string">&quot;commerce-sdk-isomorphic&quot;</span>;
@@ -241,7 +242,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperStores/apis/DefaultApi.ts:201</li>
+									<li>Defined in src/lib/shopperStores/apis/DefaultApi.ts:202</li>
 								</ul>
 							</aside>
 							<h4 class="tsd-parameters-title">Parameters</h4>
@@ -263,7 +264,7 @@
 					<div class="tsd-signature tsd-kind-icon">client<wbr>Config<span class="tsd-signature-symbol">:</span> <a href="clientconfig.clientconfig-1.html" class="tsd-signature-type">ClientConfig</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">ConfigParameters</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol"> &amp; </span><span class="tsd-signature-symbol">{ </span>baseUri<span class="tsd-signature-symbol">: </span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> }</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperStores/apis/DefaultApi.ts:194</li>
+							<li>Defined in src/lib/shopperStores/apis/DefaultApi.ts:195</li>
 						</ul>
 					</aside>
 				</section>
@@ -273,7 +274,7 @@
 					<div class="tsd-signature tsd-kind-icon">default<wbr>Base<wbr>Uri<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">"https://{shortCode}.api.commercecloud.salesforce.com/store/shopper-stores/v1"</span><span class="tsd-signature-symbol"> = currentBaseUri</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperStores/apis/DefaultApi.ts:196</li>
+							<li>Defined in src/lib/shopperStores/apis/DefaultApi.ts:197</li>
 						</ul>
 					</aside>
 				</section>
@@ -283,7 +284,7 @@
 					<div class="tsd-signature tsd-kind-icon">param<wbr>Keys<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{ </span>getStores<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"ids"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>getStoresRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"ids"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>searchStores<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"countryCode"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"distanceUnit"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"latitude"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"longitude"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"maxDistance"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"postalCode"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"locale"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"limit"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"offset"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"personalized"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">; </span>searchStoresRequired<span class="tsd-signature-symbol">: </span><span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">"organizationId"</span><span class="tsd-signature-symbol">, </span><span class="tsd-signature-type">"siteId"</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol"> }</span><span class="tsd-signature-symbol"> = {getStores: [&#x27;organizationId&#x27;,&#x27;ids&#x27;,&#x27;siteId&#x27;,&#x27;locale&#x27;,&#x27;personalized&#x27;,],getStoresRequired: [&#x27;organizationId&#x27;,&#x27;ids&#x27;,&#x27;siteId&#x27;,],searchStores: [&#x27;organizationId&#x27;,&#x27;siteId&#x27;,&#x27;countryCode&#x27;,&#x27;distanceUnit&#x27;,&#x27;latitude&#x27;,&#x27;longitude&#x27;,&#x27;maxDistance&#x27;,&#x27;postalCode&#x27;,&#x27;locale&#x27;,&#x27;limit&#x27;,&#x27;offset&#x27;,&#x27;personalized&#x27;,],searchStoresRequired: [&#x27;organizationId&#x27;,&#x27;siteId&#x27;,],} as const</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperStores/apis/DefaultApi.ts:210</li>
+							<li>Defined in src/lib/shopperStores/apis/DefaultApi.ts:211</li>
 						</ul>
 					</aside>
 					<div class="tsd-type-declaration">
@@ -318,7 +319,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperStores/apis/DefaultApi.ts:260</li>
+									<li>Defined in src/lib/shopperStores/apis/DefaultApi.ts:265</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -343,7 +344,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperStores/apis/DefaultApi.ts:288</li>
+									<li>Defined in src/lib/shopperStores/apis/DefaultApi.ts:297</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -389,7 +390,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperStores/apis/DefaultApi.ts:448</li>
+									<li>Defined in src/lib/shopperStores/apis/DefaultApi.ts:465</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -424,7 +425,7 @@
 						<li class="tsd-description">
 							<aside class="tsd-sources">
 								<ul>
-									<li>Defined in src/lib/shopperStores/apis/DefaultApi.ts:497</li>
+									<li>Defined in src/lib/shopperStores/apis/DefaultApi.ts:518</li>
 								</ul>
 							</aside>
 							<div class="tsd-comment tsd-typography">
@@ -480,7 +481,7 @@
 					<div class="tsd-signature tsd-kind-icon">api<wbr>Paths<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">object</span></div>
 					<aside class="tsd-sources">
 						<ul>
-							<li>Defined in src/lib/shopperStores/apis/DefaultApi.ts:198</li>
+							<li>Defined in src/lib/shopperStores/apis/DefaultApi.ts:199</li>
 						</ul>
 					</aside>
 					<section class="tsd-panel tsd-member tsd-kind-variable tsd-parent-kind-object-literal">
@@ -489,7 +490,7 @@
 						<div class="tsd-signature tsd-kind-icon">get<wbr>Stores<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/stores&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperStores/apis/DefaultApi.ts:199</li>
+								<li>Defined in src/lib/shopperStores/apis/DefaultApi.ts:200</li>
 							</ul>
 						</aside>
 					</section>
@@ -499,7 +500,7 @@
 						<div class="tsd-signature tsd-kind-icon">search<wbr>Stores<span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol"> = &quot;/organizations/{organizationId}/store-search&quot;</span></div>
 						<aside class="tsd-sources">
 							<ul>
-								<li>Defined in src/lib/shopperStores/apis/DefaultApi.ts:200</li>
+								<li>Defined in src/lib/shopperStores/apis/DefaultApi.ts:201</li>
 							</ul>
 						</aside>
 					</section>
