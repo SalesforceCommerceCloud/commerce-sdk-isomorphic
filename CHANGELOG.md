@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## v5.9.0
+
+### Bug Fixes
+
+- Fix the generated `PathParameters` type for operations whose path parameter is an inline enum. It referenced an enum type that was never declared (for example `ScopeEnum`), which failed the TypeScript build. It now uses the declared type (for example `GetPageMetaTagsScopeEnum`).
+
 ## v5.8.0
 
 ### API Versions
