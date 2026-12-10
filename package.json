@@ -1,6 +1,6 @@
 {
   "name": "commerce-sdk-isomorphic",
-  "version": "5.6.0",
+  "version": "5.9.0",
   "private": false,
   "description": "Salesforce Commerce SDK Isomorphic",
   "bugs": {
@@ -36,7 +36,7 @@
     "ci": "rm -rf node_modules && yarn install",
     "clean": "rm -rf build lib src/lib commerce-sdk-isomorphic-with-deps.tgz",
     "depcheck": "depcheck",
-    "diffApis": "raml-toolkit diff --dir ./temp/oldApis ./apis -f console -o temp/diffApis.txt -s oas",
+    "diffApis": "raml-toolkit diff --dir ./temp/diff/old ./temp/diff/new -f console -o temp/diffApis.txt -s oas",
     "doc": "yarn run generateVersionTable && yarn run doc:generate",
     "doc:generate": "typedoc --mode modules src/lib/** --external-modulemap \".*/src/lib/([\\w]+)\" --exclude \"src/lib/index.ts\"",
     "eject": "react-scripts eject",
@@ -53,8 +53,8 @@
     "test:exports": "node --test src/test/packageExports.mjs",
     "test:react": "react-scripts test --env=jest-environment-jsdom-sixteen src/environment",
     "test:unit": "jest --coverage --testPathIgnorePatterns node_modules src/environment --silent",
-    "test:workflow": "node --test src/test/releaseOnMergeWorkflow.mjs src/test/publishAutoTriggerWorkflow.mjs",
-    "updateApis": "ts-node --compiler-options '{\"module\": \"commonjs\", \"target\": \"ES6\" }' scripts/updateApis.ts && yarn diffApis"
+    "test:workflow": "node --test src/test/releaseOnMergeWorkflow.mjs src/test/publishAutoTriggerWorkflow.mjs src/test/publishOidcWorkflow.mjs",
+    "updateApis": "ts-node --compiler-options '{\"module\": \"commonjs\", \"target\": \"ES6\" }' scripts/updateApis.ts"
   },
   "husky": {
     "hooks": {
@@ -127,15 +127,12 @@
     "@rollup/plugin-node-resolve": "8.4.0",
     "@testing-library/jest-dom": "5.16.4",
     "@testing-library/react": "10.4.9",
-    "@types/adm-zip": "^0.5.0",
     "@types/fs-extra": "^9.0.13",
     "@types/node-fetch": "^2.6.2",
     "@types/react-dom": "^16.9.16",
     "@types/seedrandom": "^3.0.8",
     "@typescript-eslint/eslint-plugin": "^4.33.0",
     "@typescript-eslint/parser": "^4.33.0",
-    "adm-zip": "^0.5.10",
-    "anypoint-cli-v4": "1.6.12",
     "autoprefixer": "9.8.8",
     "bundlesize2": "^0.0.31",
     "depcheck": "^1.4.3",
@@ -187,7 +184,11 @@
     "react-dom": ">=16.8.0"
   },
   "engines": {
-    "node": ">=12"
+    "node": "^20.0.0 || ^22.0.0 || ^24.0.0 || ^26.0.0"
+  },
+  "volta": {
+    "node": "24.22.0",
+    "yarn": "1.22.22"
   },
   "bundlesize": [
     {
@@ -196,7 +197,7 @@
     },
     {
       "path": "commerce-sdk-isomorphic-with-deps.tgz",
-      "maxSize": "1.3 MB"
+      "maxSize": "1.4 MB"
     }
   ],
   "proxy": "https://SHORTCODE.api.commercecloud.salesforce.com"

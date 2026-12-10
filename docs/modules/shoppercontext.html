@@ -357,7 +357,7 @@
 					<div class="tsd-comment tsd-typography">
 						<dl class="tsd-comment-tags">
 							<dt>property</dt>
-							<dd><p>title: A short, human-readable summary of the problem type.  It will not change from occurrence to occurrence of the  problem, except for purposes of localization</p>
+							<dd><p>title: A short, human-readable summary of the problem type.  It will not change from occurrence to occurrence of the problem, except for purposes of localization</p>
 								<ul>
 									<li><strong>Max Length:</strong> 256</li>
 								</ul>
@@ -407,7 +407,7 @@
 							<dd><p>assignmentQualifiers: Map of assignment qualifiers for the shopper context. Set this object when using the assignment framework to activate experiences based on assignment qualifiers. Currently, only pricing and promotion experiences are supported. Object size is limited to 20 key-value pairs (properties).</p>
 							</dd>
 							<dt>property</dt>
-							<dd><p>clientIp: The IP Address of the client. If the client IP is not a valid IPv4 address, a Bad Request (400) error is thrown. This property is available with B2C Commerce version 24.7.  When <code>clientIp</code> is set, the geolocation based on the <code>clientIp</code> is returned in the <code>X-Geolocation</code> header in the response. Note: Use/retrieve this header in a case insensitive manner.  However, if the <code>geoLocation</code> attribute is also set in the context, it takes precedence over the <code>clientIp</code>, and the <code>X-Geolocation</code> header returns the geolocation based on the <code>geoLocation</code> attribute.  The query parameter <code>evaluateContextWithClientIp</code> determines whether to evaluate the context using the provided <code>clientIp</code>.   - If <code>evaluateContextWithClientIp</code> is set to <code>true</code>:     - The <code>clientIp</code> is saved and used in subsequent requests.           Note: If <code>geoLocation</code> is also saved in the context, it takes precedence over the <code>clientIp</code>.   - If <code>evaluateContextWithClientIp</code> is set to <code>false</code>:     - The <code>clientIp</code> is not saved and is not used in subsequent requests.</p>
+							<dd><p>clientIp: The IP Address of the client. If the client IP is not a valid IPv4 address, a Bad Request (400) error is thrown. This property is available with B2C Commerce version 24.7.  When <code>clientIp</code> is set, the geolocation based on the <code>clientIp</code> is returned in the <code>X-Geolocation</code> header in the response. Note: Use/retrieve this header in a case insensitive manner.  However, if the <code>geoLocation</code> attribute is also set in the context, it takes precedence over the <code>clientIp</code>, and the <code>X-Geolocation</code> header returns the geolocation based on the <code>geoLocation</code> attribute.  The query parameter <code>evaluateContextWithClientIp</code> determines whether to evaluate the context using the provided <code>clientIp</code>.   - If <code>evaluateContextWithClientIp</code> is set to <code>true</code>:     - The <code>clientIp</code> is saved and used in subsequent requests.      Note: If <code>geoLocation</code> is also saved in the context, it takes precedence over the <code>clientIp</code>.   - If <code>evaluateContextWithClientIp</code> is set to <code>false</code>:     - The <code>clientIp</code> is not saved and is not used in subsequent requests.</p>
 							</dd>
 							<dt>property</dt>
 							<dd><p>geoLocation:</p>
@@ -717,36 +717,6 @@
 					<li class="globals  ">
 						<a href="../globals.html"><em>Globals</em></a>
 					</li>
-					<li class=" tsd-kind-module">
-						<a href="clientconfig.html">client<wbr>Config</a>
-					</li>
-					<li class=" tsd-kind-module">
-						<a href="config.html">config</a>
-					</li>
-					<li class=" tsd-kind-module">
-						<a href="helpers.html">helpers</a>
-					</li>
-					<li class=" tsd-kind-module">
-						<a href="maintenanceerror.html">maintenance<wbr>Error</a>
-					</li>
-					<li class=" tsd-kind-module">
-						<a href="responseerror.html">response<wbr>Error</a>
-					</li>
-					<li class=" tsd-kind-module">
-						<a href="shopperavailability.html">shopper<wbr>Availability</a>
-					</li>
-					<li class=" tsd-kind-module">
-						<a href="shopperbaskets.html">shopper<wbr>Baskets</a>
-					</li>
-					<li class=" tsd-kind-module">
-						<a href="shopperbasketsv2.html">shopper<wbr>Basketsv2</a>
-					</li>
-					<li class=" tsd-kind-module">
-						<a href="shopperconfigurations.html">shopper<wbr>Configurations</a>
-					</li>
-					<li class=" tsd-kind-module">
-						<a href="shopperconsents.html">shopper<wbr>Consents</a>
-					</li>
 					<li class="current tsd-kind-module">
 						<a href="shoppercontext.html">shopper<wbr>Context</a>
 						<ul>
@@ -754,45 +724,6 @@
 								<a href="shoppercontext.shoppercontextstypes.html">Shopper<wbr>Contexts<wbr>Types</a>
 							</li>
 						</ul>
-					</li>
-					<li class=" tsd-kind-module">
-						<a href="shoppercustomers.html">shopper<wbr>Customers</a>
-					</li>
-					<li class=" tsd-kind-module">
-						<a href="shopperexperience.html">shopper<wbr>Experience</a>
-					</li>
-					<li class=" tsd-kind-module">
-						<a href="shoppergiftcertificates.html">shopper<wbr>Gift<wbr>Certificates</a>
-					</li>
-					<li class=" tsd-kind-module">
-						<a href="shopperlogin.html">shopper<wbr>Login</a>
-					</li>
-					<li class=" tsd-kind-module">
-						<a href="shopperorders.html">shopper<wbr>Orders</a>
-					</li>
-					<li class=" tsd-kind-module">
-						<a href="shopperpayments.html">shopper<wbr>Payments</a>
-					</li>
-					<li class=" tsd-kind-module">
-						<a href="shopperproducts.html">shopper<wbr>Products</a>
-					</li>
-					<li class=" tsd-kind-module">
-						<a href="shopperpromotions.html">shopper<wbr>Promotions</a>
-					</li>
-					<li class=" tsd-kind-module">
-						<a href="shoppersearch.html">shopper<wbr>Search</a>
-					</li>
-					<li class=" tsd-kind-module">
-						<a href="shopperseo.html">shopper<wbr>Seo</a>
-					</li>
-					<li class=" tsd-kind-module">
-						<a href="shopperstores.html">shopper<wbr>Stores</a>
-					</li>
-					<li class=" tsd-kind-module">
-						<a href="templateurl.html">template<wbr>Url</a>
-					</li>
-					<li class=" tsd-kind-module">
-						<a href="version.html">version</a>
 					</li>
 				</ul>
 			</nav>

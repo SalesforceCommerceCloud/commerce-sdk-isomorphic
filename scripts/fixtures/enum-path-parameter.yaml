@@ -1,0 +1,34 @@
+openapi: 3.0.3
+info:
+  title: Enum path parameter fixture
+  version: 1.0.0
+servers:
+  - url: https://{shortCode}.api.commercecloud.salesforce.com/fixture/enum-path-parameter/v1
+    variables:
+      shortCode:
+        default: shortCode
+paths:
+  /organizations/{organizationId}/page-meta-tags/{scope}:
+    get:
+      operationId: getPageMetaTags
+      parameters:
+        - name: organizationId
+          in: path
+          required: true
+          schema:
+            type: string
+        - name: scope
+          in: path
+          required: true
+          schema:
+            type: string
+            enum:
+              - home
+              - product_detail
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
