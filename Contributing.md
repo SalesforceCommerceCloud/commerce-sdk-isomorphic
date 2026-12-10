@@ -30,6 +30,28 @@ $ yarn build:lib
 $ yarn test
 ```
 
+## Publishing to npm
+
+Both publishing workflows (`publish.yml` for releases, `publish-preview.yml` for the nightly preview) authenticate with npm Trusted Publishing (OIDC). No npm token is stored in the repository, so there is nothing to rotate.
+
+A package maintainer registers each workflow once in the npm settings for `commerce-sdk-isomorphic`, as a GitHub Actions trusted publisher. Add one entry per workflow, using these case-sensitive values:
+
+| Setting | Value |
+| --- | --- |
+| Organization | `SalesforceCommerceCloud` |
+| Repository | `commerce-sdk-isomorphic` |
+| Workflow filename | `publish.yml`, then `publish-preview.yml` as a second entry |
+| Environment | Leave unset; the jobs use no GitHub environment |
+
+- A newly registered publisher expires unless it completes a successful publish within **2 days**. Register `publish.yml` shortly before a release is due. If it expires, delete it and register it again.
+- Publishing needs npm 11.5.1 or newer and a GitHub-hosted runner. Each workflow checks the npm version before it publishes.
+- `repository.url` in `package.json` must match the GitHub repository exactly.
+- npm validates the workflow filename, so renaming either workflow file breaks publishing until its trusted publisher entry is recreated.
+
+If a publish fails with an authentication error, check the trusted publisher entries and their expiry first. To recover a release after fixing them, re-run `Publish to NPM` with `workflow_dispatch` and the existing tag.
+
+**Rollback:** to return to token authentication, revert the change that introduced Trusted Publishing and make sure an `NPM_TOKEN` secret with publish access is still configured. The workflows no longer read that secret.
+
 ## Preview Releases
 
 ### Nightly preview
