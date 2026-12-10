@@ -8,6 +8,9 @@ on:
 jobs:
   publish-preview-to-npm:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
     steps:
       - uses: actions/checkout@v3
         with:
@@ -16,7 +19,6 @@ jobs:
       - uses: actions/setup-node@v3
         with:
           node-version: '24.x'
-          registry-url: 'https://registry.npmjs.org'
       - run: yarn install
       - name: Bump to nightly preview version
         run: |
@@ -27,6 +29,15 @@ jobs:
           npm version --no-git-tag-version "$NEW_VERSION"
       - run: yarn run renderTemplates
       - run: yarn build:lib
+      - name: Verify npm supports trusted publishing
+        # Trusted publishing needs npm >= 11.5.1; an older npm would otherwise
+        # fail mid-publish with an opaque auth error.
+        run: |
+          echo "npm executable: $(which npm)"
+          NPM_VERSION=$(npm --version)
+          echo "npm version: $NPM_VERSION (minimum 11.5.1)"
+          if ! printf '%s\n' 11.5.1 "$NPM_VERSION" | sort -C -V; then
+            echo "::error::npm $NPM_VERSION is older than 11.5.1, the first version with trusted publishing"
+            exit 1
+          fi
       - run: npm publish --tag preview
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
