@@ -50,7 +50,7 @@ A package maintainer registers each workflow once in the npm settings for `comme
 
 If a publish fails with an authentication error, check the trusted publisher entries and their expiry first. To recover a release after fixing them, re-run `Publish to NPM` with `workflow_dispatch` and the existing tag.
 
-Keep the `NPM_TOKEN` secret until both workflows have published once through OIDC, then delete it and revoke the npm token.
+The workflows do not read `NPM_TOKEN`. Keep the secret only so a rollback can restore publishing. Once both workflows have published once through OIDC, delete it and revoke the npm token.
 
 **Rollback:** to return to token authentication, revert the change that introduced Trusted Publishing and make sure an `NPM_TOKEN` secret with publish access is configured. If the secret was already deleted, create a new npm token with publish access and store it as `NPM_TOKEN` first. The workflows no longer read that secret.
 
